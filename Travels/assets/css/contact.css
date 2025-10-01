@@ -1,0 +1,166 @@
+/* ===================================================================
+   CONTACT PAGE STYLESHEET | SHRISH TRAVELS
+   Contains styles ONLY for the contact page's unique layout and form.
+   =================================================================== */
+
+/* --- 1. Main Page Layout & Header --- */
+.contact-page-wrapper {
+    background-color: var(--clr-bg-light);
+    padding: 2rem 0; /* Base padding for mobile */
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 1.5rem;
+}
+
+
+/* --- 2. Contact Info Sidebar (Left Column) --- */
+.contact-info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.info-card {
+    background-color: #ffffff;
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    box-shadow: var(--box-shadow);
+    border: 1px solid #e5e7eb;
+}
+
+.info-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid var(--clr-secondary);
+    padding-bottom: 0.75rem;
+    color: var(--clr-primary);
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.contact-item i {
+    font-size: 1.5rem;
+    color: var(--clr-primary);
+    margin-top: 5px;
+    width: 24px;
+    text-align: center;
+}
+
+.contact-item div span {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--clr-text-muted);
+    font-weight: 500;
+}
+
+.contact-item div a,
+.contact-item div address {
+    font-style: normal;
+    font-weight: 600;
+    color: var(--clr-text-dark);
+    text-decoration: none;
+    word-break: break-word; /* Prevents long emails from overflowing */
+}
+.contact-item div a:hover {
+    color: var(--clr-primary);
+}
+
+.map-container {
+    border-radius: 0.5rem;
+    overflow: hidden;
+    margin-top: 1rem;
+    border: 1px solid #e5e7eb;
+}
+
+.map-container iframe {
+    display: block; /* Removes bottom space under iframe */
+}
+
+
+/* --- 3. Contact Form (Right Column) --- */
+.contact-form-container {
+    background-color: #ffffff;
+    border-radius: var(--border-radius);
+    padding: 2rem 1.5rem;
+    box-shadow: var(--box-shadow);
+    border: 1px solid #e5e7eb;
+}
+
+.form-header {
+    text-align: left;
+    margin-bottom: 2rem;
+}
+
+.form-header h2 {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    color: var(--clr-primary);
+    text-align: left;
+}
+.form-header p {
+    color: var(--clr-text-muted);
+    text-align: left;
+}
+ 
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--clr-primary);
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    padding: 1rem;
+}
+
+/* --- 4. Responsive Adjustments --- */
+@media (min-width: 992px) {
+    .contact-page-wrapper {
+        padding: 5rem 0;
+    }
+    .contact-layout {
+        grid-template-columns: 1fr 1.25fr; /* Desktop: Two columns */
+        gap: 3rem;
+    }
+}
+/* --- 1. Main Page Layout & Header --- */
+.contact-page-wrapper {
+    padding: 3rem 0;
+}
+.page-header {
+    margin-bottom: 2rem;
+}
+.contact-layout {
+    gap: 1.5rem;
+}
+/* --- 2. Contact Info & Form --- */
+.info-card, .contact-form-container {
+    padding: 1.5rem; /* Standardize mobile padding */
+}
+.contact-item {
+    margin-bottom: 1.25rem;
+}
+.contact-item div a, .contact-item div address {
+    font-size: 1rem; /* Adjust font size */
+}
+/* --- Responsive Adjustments --- */
+@media (min-width: 992px) {
+    .contact-page-wrapper { padding: 5rem 0; }
+    .info-card, .contact-form-container { padding: 2rem; }
+    .contact-layout { grid-template-columns: 1fr 1.25fr; gap: 3rem; }
+}

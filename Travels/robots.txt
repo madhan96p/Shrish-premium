@@ -1,0 +1,10 @@
+# ===================================================================
+# ROBOTS.TXT FOR SHRISH TRAVELS
+# ===================================================================
+
+# Allow all friendly web crawlers to access the entire site.
+User-agent: *
+Allow: /
+
+# Provide the location of the sitemap to all crawlers.
+Sitemap: https://travels.shrishgroup.com/sitemap.xml

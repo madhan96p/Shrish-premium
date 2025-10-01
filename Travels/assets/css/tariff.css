@@ -1,0 +1,467 @@
+/* ===================================================================
+   TARIFF PAGE STYLESHEET | SHRISH TRAVELS
+   Contains styles ONLY for the tariff page's unique sections.
+   =================================================================== */
+
+/* --- 1. Tariff Hero Section --- */
+#tariff-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5rem 1rem;
+    min-height: 50vh;
+    background: linear-gradient(rgba(17, 24, 39, 0.7), rgba(17, 24, 39, 0.7)), url('https://placehold.co/1920x1080/111827/f3f4f6?text=Transparent+Pricing') no-repeat center center/cover;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+#tariff-hero .hero-title {
+    font-size: clamp(2.25rem, 6vw, 3.5rem);
+}
+
+#tariff-hero .hero-subtitle {
+    font-size: clamp(1rem, 4vw, 1.2rem);
+    max-width: 700px;
+    margin: 1rem auto 0;
+}
+
+/* --- 2. Tab Navigation --- */
+.tabs-container {
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 50px;
+    padding: 0.5rem;
+    box-shadow: var(--box-shadow);
+    max-width: 500px;
+    margin: 0 auto 2rem auto;
+    border: 1px solid #e5e7eb;
+}
+
+.tab-button {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: none;
+    background-color: transparent;
+    border-radius: 50px;
+    font-family: var(--font-primary);
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--clr-text-muted);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.tab-button.active {
+    background-color: var(--clr-primary);
+    color: #ffffff;
+    box-shadow: var(--box-shadow-md);
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.intro-note {
+    background: #ffffff;
+    border-left: 4px solid var(--clr-primary);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--box-shadow);
+}
+.intro-note h4 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--clr-primary);
+    margin-bottom: 0.5rem;
+}
+
+/* --- 3. Package Cards --- */
+.packages-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile-first */
+    gap: 1.5rem;
+}
+
+.package-card {
+    background-color: #ffffff;
+    border-radius: var(--border-radius);
+    border: 1px solid #e5e7eb;
+    box-shadow: var(--box-shadow);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    position: relative;
+}
+.package-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--box-shadow-hover);
+    border-color: var(--clr-primary);
+}
+
+.popular-badge {
+    position: absolute;
+    top: 0;
+    right: 1.5rem;
+    background: linear-gradient(135deg, var(--clr-accent), #c2410c);
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 0 0 0.5rem 0.5rem;
+    box-shadow: var(--box-shadow);
+}
+
+.card-header {
+    padding: 1.5rem;
+    text-align: center;
+}
+.card-header h3 {
+    font-size: 1.5rem;
+}
+
+.card-price {
+    background-color: var(--clr-bg-light);
+    padding: 1.5rem;
+    text-align: center;
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+}
+.price {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--clr-primary);
+    line-height: 1;
+}
+.price-unit {
+    display: block;
+    color: var(--clr-text-muted);
+    font-weight: 500;
+}
+
+.card-features {
+    list-style: none;
+    padding: 1.5rem;
+    margin: 0;
+    flex-grow: 1; /* Pushes actions to the bottom */
+}
+.card-features li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0;
+    color: var(--clr-text-dark);
+}
+.card-features li i {
+    color: var(--clr-primary);
+    font-size: 1.25rem;
+}
+
+.card-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding: 0 1.5rem 1.5rem;
+}
+.btn-estimate, .btn-book {
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    text-decoration: none;
+    border: 2px solid var(--clr-primary);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+.btn-estimate {
+    background-color: #ffffff;
+    color: var(--clr-primary);
+}
+.btn-book {
+    background-color: var(--clr-primary);
+    color: #ffffff;
+}
+.btn-estimate:hover {
+    background-color: var(--clr-bg-light);
+}
+.btn-book:hover {
+    background-color: var(--clr-primary-dark, #1e3a8a); /* Fallback */
+}
+
+/* --- 4. Estimator Modal & Quotation --- */
+ 
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+.modal-title {
+    font-size: 1.25rem;
+}
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.modal-body {
+    padding: 1.5rem;
+    overflow-y: auto;
+}
+.estimator-form .form-group {
+    margin-bottom: 1rem;
+}
+.estimator-form .form-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+}
+.estimate-result {
+    margin-top: 1.5rem;
+    text-align: center;
+    padding: 1rem;
+    background: var(--clr-bg-light);
+    border-radius: 0.5rem;
+}
+.result-label {
+    font-weight: 500;
+    color: var(--clr-text-muted);
+}
+.result-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--clr-primary);
+}
+
+.modal-footer {
+    padding: 1rem 1.5rem;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: flex-end;
+}
+.quotation-footer-actions {
+    width: 100%;
+    text-align: center;
+}
+.secondary-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.btn-secondary-action {
+    background: none; border: none; font-weight: 600;
+    color: var(--clr-text-muted); cursor: pointer;
+}
+
+/* Quotation Preview styles */
+.quotation-preview-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+.preview-header h4 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+.preview-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+.preview-total {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 1rem;
+    margin-top: 1rem;
+    border-top: 2px solid #e5e7eb;
+    font-weight: 700;
+}
+.total-amount {
+    font-size: 1.25rem;
+    color: var(--clr-primary);
+}
+.preview-disclaimer {
+    font-size: 0.8rem;
+    color: var(--clr-text-muted);
+    text-align: center;
+    margin-top: 1rem;
+}
+
+
+/* --- 5. Responsive Adjustments --- */
+@media (max-width: 480px) {
+    .tabs-container {
+        flex-direction: column;
+        border-radius: var(--border-radius);
+    }
+    .tab-button {
+        border-radius: var(--border-radius);
+    }
+}
+
+@media (min-width: 768px) {
+    .packages-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .packages-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    #local-tab .packages-grid {
+        grid-template-columns: repeat(4, 1fr); /* More columns for local */
+    }
+}
+
+/* ===================================================================
+   TARIFF PAGE STYLESHEET (V2 - UI REBUILD) | SHRISH TRAVELS
+   =================================================================== */
+
+/* --- 1. Tariff Hero Section --- */
+#tariff-hero {
+    min-height: 50vh;
+    background-image: linear-gradient(rgba(17, 24, 39, 0.7), rgba(17, 24, 39, 0.7)), url('../images/tariff-hero-bg.jpg');
+    /* You will need to add this image */
+}
+
+/* --- 2. Tab Navigation --- */
+.tabs-container {
+    display: flex; background-color: #ffffff; border-radius: 50px; padding: 0.5rem;
+    box-shadow: var(--box-shadow); max-width: 500px; margin: 0 auto 2rem auto; border: 1px solid #e5e7eb;
+}
+.tab-button {
+    flex: 1; padding: 0.75rem 1rem; border: none; background-color: transparent; border-radius: 50px;
+    font-family: var(--font-primary); font-weight: 600; font-size: 1rem; color: var(--clr-text-muted);
+    cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 0.5rem; transition: all 0.3s ease;
+}
+.tab-button.active {
+    background-color: var(--clr-primary); color: #ffffff;
+}
+.tab-content { display: none; }
+.tab-content.active { display: block; animation: fadeIn 0.5s ease-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.intro-note {
+    background: #ffffff; border-left: 4px solid var(--clr-primary); border-radius: var(--border-radius);
+    padding: 1.5rem; margin-bottom: 2rem; box-shadow: var(--box-shadow);
+}
+.intro-note h4 { display: flex; align-items: center; gap: 0.75rem; color: var(--clr-primary); margin-bottom: 0.5rem; }
+
+/* --- 3. Package Cards (REDESIGNED) --- */
+.packages-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem;
+}
+.package-card {
+    background-color: #ffffff; border-radius: var(--border-radius); border: 1px solid #e5e7eb;
+    box-shadow: var(--box-shadow); display: flex; flex-direction: column; overflow: hidden;
+    transition: all 0.3s ease; position: relative;
+}
+.package-card:hover { transform: translateY(-8px); box-shadow: var(--box-shadow-hover); border-color: var(--clr-primary); }
+.popular-badge {
+    position: absolute; top: 0; right: 1.5rem; background: linear-gradient(135deg, var(--clr-accent), #c2410c);
+    color: #ffffff; padding: 0.5rem 1rem; font-size: 0.8rem; font-weight: 700;
+    border-radius: 0 0 0.5rem 0.5rem; box-shadow: var(--box-shadow);
+}
+.card-header { padding: 1.5rem; text-align: center; border-bottom: 1px solid #f3f4f6; background-color: var(--clr-bg-light); }
+.card-header h3 { font-size: 1.5rem; color: var(--clr-primary); }
+.card-price { padding: 1.5rem; text-align: center; }
+.price { font-size: 2.75rem; font-weight: 900; color: var(--clr-text-dark); line-height: 1; }
+.price-unit { display: block; color: var(--clr-text-muted); font-weight: 500; }
+.card-features { list-style: none; padding: 0 1.5rem; margin: 0; flex-grow: 1; }
+.card-features li { display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem 0; color: var(--clr-text-dark); border-bottom: 1px solid #f3f4f6;}
+.card-features li:last-child { border-bottom: none; }
+.card-features li i { color: var(--clr-primary); font-size: 1.25rem; }
+.card-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 1.5rem; border-top: 1px solid #f3f4f6; }
+.btn-estimate, .btn-book { padding: 0.75rem 1rem; font-weight: 600; border-radius: 50px; text-decoration: none; border: 2px solid var(--clr-primary); cursor: pointer; transition: all 0.3s ease; text-align: center; }
+.btn-estimate { background-color: #ffffff; color: var(--clr-primary); }
+.btn-book { background-color: var(--clr-primary); color: #ffffff; }
+.btn-estimate:hover { background-color: var(--clr-bg-light); }
+.btn-book:hover { background-color: #1e3a8a; }
+
+/* --- 4. FAQ Section (REDESIGNED) --- */
+#faq.section {
+    background-color: #eef2ff; /* A lighter, more professional background */
+}
+#faq .section-title {
+    color: var(--clr-primary);
+}
+#faq .faq-item {
+    background-color: #ffffff; /* Override dark-bg styles from common.css */
+    border-color: #e5e7eb;
+}
+#faq .faq-question span, #faq .faq-content p {
+    color: var(--clr-text-dark); /* Override dark-bg styles */
+}
+#faq .faq-content p {
+    color: var(--clr-text-muted);
+}
+
+/* --- 5. Modal Styles (Inherited from common.css, with small tweaks) --- */
+.modal-body { overflow-y: auto; padding: 1.5rem; }
+.estimator-form .form-input { width: 100%; } /* Ensures it uses common form styles */
+.estimate-result { margin-top: 1.5rem; text-align: center; padding: 1rem; background: var(--clr-bg-light); border-radius: 0.5rem; }
+.result-label { font-weight: 500; color: var(--clr-text-muted); }
+.result-value { font-size: 2rem; font-weight: 700; color: var(--clr-primary); }
+.modal-header, .modal-footer { padding: 1rem 1.5rem; border-color: #e5e7eb; text-align: left; }
+.modal-footer { justify-content: space-between; }
+.quotation-footer-actions { width: 100%; display: flex; justify-content: space-between; align-items: center; }
+.btn-secondary-action { background: none; border: none; font-weight: 600; color: var(--clr-text-muted); cursor: pointer; }
+.quotation-preview-card { border: 1px solid #e5e7eb; border-radius: 0.5rem; padding: 1rem; text-align: left; }
+.preview-item, .preview-total { display: flex; justify-content: space-between; padding: 0.5rem 0; }
+.preview-total { border-top: 2px solid #e5e7eb; font-weight: 700; }
+.total-amount { font-size: 1.25rem; color: var(--clr-primary); }
+.preview-disclaimer { font-size: 0.8rem; color: var(--clr-text-muted); text-align: center; margin-top: 1rem; }
+
+/* --- 3. Package Cards (REDESIGNED) --- */
+/* ... existing card styles ... */
+.card-header {
+    padding: 1.25rem; /* Tighter header */
+}
+.card-price {
+    padding: 1rem 1.5rem;
+}
+.price {
+    font-size: 2.25rem; /* REDUCED font size for mobile */
+}
+.card-features {
+    padding: 1.25rem; /* Tighter features padding */
+}
+.card-features li {
+    padding: 0.6rem 0; /* Tighter list item spacing */
+}
+.card-actions {
+    padding: 1.25rem; /* Tighter actions padding */
+    background-color: var(--clr-bg-light); /* Adds visual separation */
+    border-top: 1px solid #e5e7eb;
+}
+/* --- Responsive Adjustments --- */
+@media (min-width: 768px) {
+    .price {
+        font-size: 2.75rem; /* Restore larger font on desktop */
+    }
+}

@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Duty Slip - Shrish Travels</title>
+    <meta name="description"
+        content="Efficiently create, manage, and share digital duty slips for Shrish Travels. Streamline your operations with our easy-to-use online tool.">
+
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon/favicon-16x16.png">
+    <link rel="icon" type="image/webp+xml" href="/assets/images/favicon/favicon.webp">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon/apple-touch-icon.png">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/duty_slip.css">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2E3WPT0X7J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-2E3WPT0X7J');
+    </script>
+</head>
+
+<body>
+    <div class="action-buttons-container">
+        <button type="button" class="action-button save" id="submit-button"
+            data-tooltip="Click this after you've confirmed and got the guest's signature.">
+            <span class="icon" style="color:black"><i class="fas fa-save"></i></span>
+            <span class="text" style="color:black">Submit Duty Slip</span>
+        </button>
+
+        <button type="button" class="action-button whatsapp-button" id="whatsapp-button"
+            data-tooltip="Politely share the duty details with the driver via WhatsApp.">
+            <span class="icon"><i class="fab fa-whatsapp"></i></span>
+            <span class="text">Share to Driver</span>
+        </button>
+
+        <button type="button" class="action-button generate-link-button" id="generate-link-button"
+            data-tooltip="Generate a unique link for this duty slip to share or save.">
+            <span class="icon"><i class="fas fa-link"></i></span>
+            <span class="text">Generate & Copy Link</span>
+        </button>
+
+        <button type="button" class="action-button download-button" id="download-pdf-button"
+            data-tooltip="Save the duty slip as a PDF file to your device.">
+            <span class="icon"><i class="fas fa-file-pdf"></i></span>
+            <span class="text">Download as PDF</span>
+        </button>
+
+        <div class="fab-main" id="fab-main-toggle">+</div>
+    </div>
+    <form id="dutySlipForm">
+        <div class="duty-slip-screen">
+            <header class="header">
+                <div class="company-info">
+                    <img src="assets/images/sh1.png" alt="Shrish Travels Logo" class="logo-screen">
+                    <div>
+                        <center>
+                            <p>Plot No.5, Door No.G1, 1st Main Road, Gangai Nagar, Velachery, Chennai - 600042</p>
+                            <strong>Cell: 8883451668, 9176500207</strong>
+                        </center>
+                    </div>
+                </div>
+                <div class="title">
+                    <h2>Duty Slip</h2>
+                </div>
+                <div class="ds-info">
+                    <div class="form-group">
+                        <input type="text" id="ds-no" placeholder="e.g., 12345">
+                        <label for="ds-no">D.S No:</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="date" id="date">
+                        <label for="date">Date:</label>
+                    </div>
+                </div>
+            </header>
+
+            <h3 class="section-header">Guest & Booking Details</h3>
+            <table class="main-body-table">
+                <tbody>
+                    <tr>
+                        <td class="left-details">
+                            <div class="form-group">
+                                <input type="text" id="org" placeholder="Client Company Name">
+                                <label for="org">Organisation :</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="guest-name" placeholder="Full Name of Passenger">
+                                <label for="guest-name">Guest Name :</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="guest-mobile" placeholder="10-Digit Mobile Number">
+                                <label for="guest-mobile">Guest Mobile No :</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="booked-by" placeholder="e.g., Mr. Kumar from HR">
+                                <label for="booked-by">Booked By :</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="time" id="rep-time">
+                                <label for="rep-time">Reporting Time :</label>
+                            </div>
+                            <div class="form-group full-width">
+                                <textarea id="rep-address" rows="2" placeholder=" "></textarea>
+                                <label for="rep-address">Reporting Address :</label>
+                            </div>
+                            <div class="form-group full-width">
+                                <textarea id="spl-ins" rows="2" placeholder=" "></textarea>
+                                <label for="spl-ins">Spl. Instruction :</label>
+                            </div>
+                        </td>
+                        <td class="right-details">
+                            <div class="form-group">
+                                <input type="text" id="booking-id" placeholder=" ">
+                                <label for="booking-id">Booking ID :</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="cc-no" placeholder=" ">
+                                <label for="cc-no">CC No :</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="emp-no" placeholder=" ">
+                                <label for="emp-no">Emp. No :</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="dept-code" placeholder=" ">
+                                <label for="dept-code">Dept. Code :</label>
+                            </div>
+                            <hr>
+                            <div class="form-group">
+                                <input type="text" id="vehicle-type" placeholder=" ">
+                                <label for="vehicle-type">Vehicle Type :</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="vehicle-no" placeholder="e.g., TN01AB1234"
+                                    style="text-transform: uppercase;">
+                                <label for="vehicle-no">Vehicle No :</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="driver-name" list="driver-list" placeholder=" ">
+                                <label for="driver-name">Driver Name :</label>
+                                <datalist id="driver-list"></datalist>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="driver-mobile" placeholder=" ">
+                                <label for="driver-mobile">Driver Mobile :</label>
+                            </div>
+                            <div class="form-group full-width">
+                                <textarea id="assignment" rows="2" placeholder=" "></textarea>
+                                <label for="assignment">Assignment :</label>
+                            </div>
+                            <div class="form-group full-width">
+                                <textarea id="next-req" rows="2" placeholder=" "></textarea>
+                                <label for="next-req">Next Requirement:</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="routing" placeholder="e.g., Airport to T. Nagar">
+                                <label for="routing">Routing :</label>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 class="section-header">Usage & Meter Reading (Shed to Shed)</h3>
+            <table class="usage-table">
+                <tbody>
+                    <tr>
+                        <td data-label="Date Out">
+                            <span class="desktop-label">Date Out:</span> <input type="date" id="date-out">
+                        </td>
+                        <td data-label="Date In">
+                            <span class="desktop-label">Date In:</span> <input type="date" id="date-in">
+                        </td>
+                        <td data-label="No. of Days">
+                            <span class="desktop-label">No. of Days:</span> <input type="text" id="total-days"
+                                placeholder="e.g., 2">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td data-label="Op. Time">
+                            <span class="desktop-label">Op. Time:</span> <input type="time" id="driver-time-out">
+                        </td>
+                        <td data-label="Cl. Time">
+                            <span class="desktop-label">Cl. Time:</span> <input type="time" id="driver-time-in">
+                        </td>
+                        <td data-label="Total Hrs">
+                            <span class="desktop-label">Total Hrs:</span> <input type="text" id="driver-total-hrs"
+                                readonly>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td data-label="Op. Km">
+                            <span class="desktop-label">Op. Km:</span> <input type="number" id="driver-km-out"
+                                placeholder="Shed Start KM" min="0">
+                        </td>
+                        <td data-label="Cl. Km">
+                            <span class="desktop-label">Cl. Km:</span> <input type="number" id="driver-km-in"
+                                placeholder="Shed End KM" min="0">
+                        </td>
+                        <td data-label="Total Kms">
+                            <span class="desktop-label">Total Kms:</span> <input type="text" id="driver-total-kms"
+                                readonly>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 class="section-header">Customer Pickup & Drop Details</h3>
+            <table class="usage-table customer-table">
+                <tbody>
+                    <tr>
+                        <td data-label="Customer Op.Time">
+                            <span class="desktop-label">Op.Time:</span> <input type="time" id="time-out">
+                        </td>
+                        <td data-label="Customer Cl.Time">
+                            <span class="desktop-label">Cl.Time:</span> <input type="time" id="time-in">
+                        </td>
+                        <td data-label="Customer Op.Km">
+                            <span class="desktop-label">Op.Km:</span> <input type="number" id="km-out"
+                                placeholder="Customer: OP KM" min="0">
+                        </td>
+                        <td data-label="Customer Cl.Km">
+                            <span class="desktop-label">Cl.Km:</span> <input type="number" id="km-in"
+                                placeholder="Customer: CL KM" min="0">
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 class="section-header">Signatures</h3>
+            <footer class="footer">
+                <div class="signature-area">
+                    For <strong>SHRISH TRAVELS</strong>
+                    <div class="signature-box" onclick="openSignaturePad('auth-signature-image')">
+                        <span id="auth-sig-placeholder">Tap to sign</span>
+                        <img id="auth-signature-image" class="signature-image" alt="Authorised Signature" />
+                    </div>
+                    Authorised Signatory
+                </div>
+                <div class="signature-area">
+                    <div class="signature-box" onclick="openSignaturePad('guest-signature-image')">
+                        <span id="guest-sig-placeholder">Tap to sign</span>
+                        <img id="guest-signature-image" class="signature-image" alt="Guest Signature" />
+                    </div>
+                    Guest Signature
+                </div>
+            </footer>
+        </div>
+    </form>
+
+    <div class="duty-slip-print">
+        <table class="print-main-table">
+            <tbody>
+                <tr>
+                    <td>
+                        <table class="print-header-table">
+                            <tr>
+                                <td>
+                                    <div style="display: flex; align-items: flex-start; gap: 10px;">
+                                        <img src="assets/images/sh1.jpg" alt="Shrish Travels Logo" class="logo-print"
+                                            >
+                                        <div>
+                                            <center>Plot No.5, Door No.G1, 1st Main Road, Gangai Nagar,<br>
+                                                Velachery, Chennai - 600042<br>
+                                                <strong>Cell: 8883451668, 9176500207</strong>
+                                            </center>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="p-h-center">DUTY SLIP</td>
+                                <td class="p-h-right">
+                                    <table>
+                                        <tr>
+                                            <td>D.S No:</td>
+                                            <td><span id="print-ds-no"></span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Date:</td>
+                                            <td><span id="print-date"></span></td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+            <tbody>
+                <tr>
+                    <td>
+                        <table class="print-body-table">
+                            <tbody>
+                                <tr>
+                                    <td class="p-b-left">
+                                        <table class="field-table">
+                                            <tr>
+                                                <td class="label">Organisation :</td>
+                                                <td class="value"><span id="print-org"></span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="label">Guest Name :</td>
+                                                <td class="value"><span id="print-guest-name"></span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="label">Guest Mobile No :</td>
+                                                <td class="value">
+                                                    <input type="text" id="guest-mobile" maxlength="10"
+                                                        oninput="validateMobile(this)">
+                                                    <span id="mobile-error"
+                                                        style="color:red;font-size:12px;display:none;">
+                                                        Enter a valid 10-digit number
+                                                    </span>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td class="label">Booked By :</td>
+                                                <td class="value"><span id="print-booked-by"></span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="label">Reporting Time :</td>
+                                                <td class="value"><span id="print-rep-time"></span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="label" style="vertical-align: top;">Reporting Address :</td>
+                                                <td class="value"><textarea id="print-rep-address" readonly></textarea>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="label" style="vertical-align: top;">Spl. Instruction :</td>
+                                                <td class="value"><textarea id="print-spl-ins" readonly></textarea></td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td class="p-b-right">
+                                        <table class="nested-right-table">
+                                            <tr>
+                                                <td class="block-1">
+                                                    <table class="field-table">
+                                                        <tr>
+                                                            <td class="label">Booking ID :</td>
+                                                            <td class="value"><span id="print-booking-id"></span></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="label">CC No :</td>
+                                                            <td class="value"><span id="print-cc-no"></span></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="label">Emp. No :</td>
+                                                            <td class="value"><span id="print-emp-no"></span></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="label">Dept. Code :</td>
+                                                            <td class="value"><span id="print-dept-code"></span></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td class="block-2">
+                                                    <table class="field-table">
+                                                        <tr>
+                                                            <td class="label">Vehicle Type :</td>
+                                                            <td class="value"><span id="print-vehicle-type"></span></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="label">Vehicle No :</td>
+                                                            <td class="value"><span id="print-vehicle-no"></span></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="label">Driver Name :</td>
+                                                            <td class="value"><span id="print-driver-name"></span></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="label">Driver Mobile :</td>
+                                                            <td class="value"><span id="print-driver-mobile"></span>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="2">
+                                                    <hr
+                                                        style="border: none; border-top: 1px solid #ccc; margin: 5px 0;">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="2">
+                                                    <table class="field-table">
+                                                        <tr>
+                                                            <td class="label" style="vertical-align: top;">Assignment :
+                                                            </td>
+                                                            <td class="value"><textarea id="print-assignment"
+                                                                    readonly></textarea></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="label" style="vertical-align: top;">Next
+                                                                Requirement:</td>
+                                                            <td class="value"><textarea id="print-next-req"
+                                                                    readonly></textarea>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+            <tbody>
+                <tr>
+                    <td>
+                        <table class="print-usage-table">
+                            <tr>
+                                <td class="usage-left-panel">
+                                    <table class="left-grid">
+                                        <tr>
+                                            <td>Date Out: <span id="print-date-out"></span></td>
+                                            <td>Date In: <span id="print-date-in"></span></td>
+                                            <td>No. of Days: <span id="print-total-days"></span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Op. Time: <span id="print-time-out-display"></span></td>
+                                            <td>Cl. Time: <span id="print-time-in-display"></span></td>
+                                            <td>Total Hrs: <span id="print-total-hrs"></span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Op. Km: <span id="print-km-out-total"></span></td>
+                                            <td>Cl. Km: <span id="print-km-in-total"></span></td>
+                                            <td>Total Kms: <span id="print-total-kms"></span></td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td class="usage-right-panel">
+                                    <div class="customer-usage-box">
+                                        <strong>CUSTOMER USAGE</strong>
+                                        Op.Time: <span id="print-time-out"></span>
+                                        Cl.Time: <span id="print-time-in"></span><br>
+                                        Op.Km: <span id="print-km-out"></span>
+                                        Cl.Km: <span id="print-km-in"></span>
+                                    </div>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+            <tbody>
+                <tr>
+                    <td>
+                        <table class="print-footer-table">
+                            <tr>
+                                <td class="p-f-auth">
+                                    For <strong>SHRISH TRAVELS</strong>
+                                    <br><br>
+                                    <img id="print-auth-signature-image" class="signature-display" alt="Auth Sig" />
+                                    <br>
+                                    Authorised Signatory
+                                </td>
+                                <td class="p-f-routing">
+                                    Routing: <span id="print-routing"></span>
+                                </td>
+                                <td class="p-f-guest">
+                                    <br><br>
+                                    <img id="print-guest-signature-image" class="signature-display" alt="Guest Sig" />
+                                    <br>
+                                    Guest Signature
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div id="signature-modal">
+        <div id="signature-modal-content">
+            <p>Please sign in the box below</p>
+            <canvas id="signature-canvas"></canvas>
+            <div class="modal-buttons">
+                <button class="btn-clear" onclick="clearSignature()">Clear</button>
+                <button class="btn-cancel" onclick="closeSignaturePad()">Cancel</button>
+                <button class="btn-save" onclick="saveSignature()">Save Signature</button>
+            </div>
+        </div>
+    </div>
+    <div class="action-confirm-modal" id="action-confirm-modal">
+        <div class="modal-content">
+            <h3 id="action-confirm-title">Confirm Action</h3>
+            <p id="action-confirm-message">Are you sure you want to proceed?</p>
+            <div class="modal-actions">
+                <button class="modal-button cancel" id="action-cancel-button">Cancel</button>
+                <button class="modal-button confirm" id="action-confirm-button">Confirm</button>
+            </div>
+        </div>
+    </div>
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="loading-spinner"></div>
+        <p>Processing... Please Wait</p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/signature_pad@4.1.7/dist/signature_pad.umd.min.js"></script>
+    <script src="/assets/js/duty_slip.js"></script>
+
+</body>
+
+</html>

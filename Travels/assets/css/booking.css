@@ -1,0 +1,166 @@
+/* ===================================================================
+   BOOKING PAGE STYLESHEET | SHRISH TRAVELS
+   Contains styles ONLY for the booking page's unique layout and form.
+   =================================================================== */
+
+/* --- 1. Main Page Layout --- */
+.booking-page-wrapper {
+    background-color: var(--clr-bg-light);
+    padding: 3rem 0; /* Base padding for mobile */
+}
+
+.booking-layout {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile-first: single column */
+    gap: 2rem;
+}
+/* --- 1. Main Page Layout --- */
+.booking-page-wrapper {
+    padding: 3rem 0; /* Add more vertical space */
+}
+.booking-form-container, .info-card {
+    padding: 1.5rem; /* Reduce padding inside cards for mobile */
+}
+.form-header {
+    margin-bottom: 1.5rem;
+}
+.form-group {
+    margin-bottom: 1rem;
+}
+.form-group input, .radio-label {
+    font-size: 0.95rem; /* Slightly smaller font for better fit */
+}
+.submit-btn {
+    font-size: 1rem;
+    padding: 0.9rem;
+}
+/* --- Responsive Adjustments --- */
+@media (min-width: 992px) {
+    .booking-page-wrapper { padding: 5rem 0; }
+    .booking-form-container, .info-card { padding: 2rem; }
+    .booking-layout { grid-template-columns: 2fr 1fr; gap: 3rem; }
+}
+
+/* --- 2. Booking Form Styles --- */
+.booking-form-container {
+    background-color: #ffffff;
+    border-radius: var(--border-radius);
+    padding: 2rem 1.5rem; /* Reduced side padding for mobile */
+    box-shadow: var(--box-shadow);
+    border: 1px solid #e5e7eb;
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.form-header h2 {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    margin-bottom: 0.5rem;
+    color: var(--clr-primary);
+}
+.form-header p {
+    color: var(--clr-text-muted);
+}
+  
+/* Custom Radio Button Styling */
+.radio-group {
+    display: flex;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+.radio-group input[type="radio"] {
+    display: none; /* Hide the default radio button */
+}
+.radio-label {
+    flex: 1;
+    text-align: center;
+    padding: 0.75rem;
+    cursor: pointer;
+    background-color: #f9fafb;
+    color: var(--clr-text-muted);
+    transition: all 0.2s ease;
+}
+.radio-group input[type="radio"]:checked + span {
+    background-color: var(--clr-primary);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    padding: 1rem;
+}
+
+/* --- 3. Info Sidebar Styles --- */
+.booking-info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.info-card {
+    background-color: #ffffff;
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    box-shadow: var(--box-shadow);
+    border: 1px solid #e5e7eb;
+}
+
+.info-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid var(--clr-secondary);
+    padding-bottom: 0.75rem;
+}
+
+.info-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.info-card li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+.info-card li i {
+    font-size: 1.5rem;
+    color: var(--clr-primary);
+}
+
+.info-card.need-help {
+    background-color: var(--clr-bg-dark);
+    color: var(--clr-text-light);
+}
+.info-card.need-help p {
+    color: #d1d5db;
+    margin-bottom: 1.5rem;
+}
+.info-card.need-help .cta-btn {
+    width: 100%;
+    margin-bottom: 1rem;
+    display: flex;
+}
+.info-card.need-help .whatsapp-btn {
+    background-color: #25d366;
+    color: #ffffff;
+}
+
+ 
+/* --- 5. Responsive Adjustments --- */
+@media (min-width: 992px) {
+    .booking-page-wrapper {
+        padding: 5rem 0;
+    }
+    .booking-layout {
+        grid-template-columns: 2fr 1fr; /* Desktop: Two columns */
+        gap: 3rem;
+    }
+}

@@ -1,0 +1,65 @@
+shrishgroup.com/
+├── 📂 assets/
+│   ├── 📂 css/
+│   │   ├── common.css         # Shared styles: header, footer, buttons, variables, popups
+│   │   ├── index.css          # Styles ONLY for the homepage (hero section, divisions grid)
+│   │   ├── about.css          # Styles ONLY for the About Us page (leadership grid, timeline)
+│   │   ├── projects.css       # Styles ONLY for the Projects portfolio page
+│   │   ├── newsroom.css       # Styles ONLY for the Newsroom page
+│   │   ├── careers.css        # Styles ONLY for the Careers page
+│   │   └── contact.css        # Styles ONLY for the Contact page
+│   │
+│   ├── 📂 js/
+│   │   ├── common.js          # Shared scripts: mobile navigation, popups, header effects
+│   │   ├── index.js           # Scripts ONLY for the homepage (e.g., dynamic content loading)
+│   │   └── subscribe.js       # Logic for the subscribe page form validation and notifications
+│   │
+│   ├── 📂 images/
+│   │   ├── 📂 general/
+│   │   │   ├── logo.webp           # Main group logo
+│   │   │   ├── hero-background.mp4 # Or .jpg for an image
+│   │   │   └── office-photo.webp  # As seen in the old site
+│   │   │
+│   │   ├── 📂 favicon/          # All favicon files
+│   │   │   ├── favicon.ico
+│   │   │   ├── apple-touch-icon.png
+│   │   │   └── ... (other sizes)
+│   │   │
+│   │   ├── 📂 leadership/       # Photos of the leadership team
+│   │   │   ├── subramaniyan.webp
+│   │   │   ├── saravanaperumal.webp
+│   │   │   └── jeganraj.webp
+│   │   │
+│   │   └── 📂 projects/          # Images for the project showcase
+│   │       ├── project-complex.webp
+│   │       └── project-highway.webp
+│   │
+│   ├── 📂 docs/
+│   │   ├── 📂 case-studies/    # PDFs for project case studies
+│   │   │   └── project1.pdf
+│   │   │
+│   │   ├── 📂 news/             # PDFs for news articles
+│   │   │   └── article1.pdf
+│   │   │
+│   │   └── 📂 media-kit/        # For the downloadable media kit ZIP file
+│   │       └── shrish-group-media-kit.zip
+│   │
+│   └── 📂 contact/
+[cite_start]│       ├── shrish_associates.vcf # vCard for Associates [cite: 4]
+[cite_start]│       └── shrish_travels.vcf    # vCard for Travels [cite: 3]
+│
+├── 📄 index.html              # The main homepage/landing page
+├── 📄 about.html               # New "About Us" & Leadership page
+├── 📄 projects.html            # New "Our Projects" portfolio page
+├── 📄 divisions.html           # New page detailing Associates & Travels
+├── 📄 newsroom.html            # New "Newsroom & Press" page
+├── 📄 careers.html             # New "Careers" page
+├── 📄 contact.html             # New "Contact Us" page
+├── 📄 subscribe.html           # The "Insider Access" subscription page
+├── 📄 privacy-policy.html      # Standard legal page
+├── 📄 terms-of-service.html    # Standard legal page
+│
+├── 📄 404.html                  # Custom "Page Not Found" page
+├── 📄 netlify.toml             # Hosting configuration for redirects (if using Netlify)
+[cite_start]├── 📄 robots.txt               # Instructions for search engine crawlers [cite: 2]
+[cite_start]└── 📄 sitemap.xml              # Map of all pages for SEO [cite: 1]

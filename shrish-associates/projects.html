@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects - shrish Associates</title>
+    <meta name="description"
+        content="Explore the portfolio of shrish Associates's completed projects, showcasing excellence in residential, commercial, and infrastructure developments.">
+    <meta name="keywords"
+        content="Associates Projects, Project Portfolio, Residential Developments, Commercial Buildings, Infrastructure Works, shrish Projects">
+    <meta name="author" content="shrish Associates">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Favicons -->
+    <link rel="icon" href="assets/icons/sh1.png" type="image/png">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="Our Projects - shrish Associates">
+    <meta property="og:description"
+        content="Explore the portfolio of shrish Associates's completed projects, showcasing excellence in residential, commercial, and infrastructure developments.">
+    <meta property="og:image" content="https://Associates.netlify.app/assets/img/projects_og.jpg">
+    <meta property="og:url" content="https://Associates.netlify.app/projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="shrish Associates">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Our Projects - shrish Associates">
+    <meta name="twitter:description"
+        content="Explore the portfolio of shrish Associates's completed projects, showcasing excellence in residential, commercial, and infrastructure developments.">
+    <meta name="twitter:image" content="https://Associates.netlify.app/assets/img/projects_og.jpg">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Our Associates Projects Portfolio",
+      "url": "https://Associates.netlify.app/projects.html",
+      "description": "A showcase of completed residential, commercial, and infrastructure projects by shrish Associates.",
+      "mainEntity": {
+        "@type": "ItemList",
+        "description": "List of Associates projects by shrish Associates. Details for each project are loaded dynamically.",
+        "itemListOrder": "https://schema.org/ItemListOrderDescending",
+        "numberOfItems": 0
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [{
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://Associates.netlify.app/home.html"
+        },{
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Projects"
+        }]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "shrish Associates",
+        "url": "https://Associates.netlify.app",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://Associates.netlify.app/assets/icons/sh1.jpg"
+        }
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .projects-section {
+            padding: 4rem 0;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .project-card.fade-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-image {
+            position: relative;
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover .project-image img {
+            transform: scale(1.05);
+        }
+
+        .project-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .project-card:hover .project-overlay {
+            opacity: 1;
+        }
+
+        .view-project {
+            background: white;
+            color: #1f2937;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .view-project:hover {
+            background: #f3f4f6;
+            transform: scale(1.05);
+        }
+
+        .project-info {
+            padding: 1.5rem;
+        }
+
+        .project-info h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-type {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1d4ed8;
+            padding: 0.25rem 0.75rem;
+            border-radius: 1rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-location {
+            color: #6b7280;
+            font-size: 0.875rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .project-description {
+            color: #6b7280;
+            font-size: 0.875rem;
+            line-height: 1.5;
+        }
+
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .projects-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .project-filters {
+                gap: 0.5rem;
+            }
+
+            .filter-btn {
+                padding: 0.5rem 1rem;
+                font-size: 0.875rem;
+            }
+
+            .hero-overlay h1 {
+                font-size: 2rem;
+            }
+
+            .hero-overlay p {
+                font-size: 1rem;
+            }
+
+            .modal-content {
+                margin: 1rem;
+                max-width: calc(100% - 2rem);
+            }
+        }
+
+        /* Loading state */
+        .loading {
+            text-align: center;
+            padding: 3rem;
+            color: #6b7280;
+        }
+
+        .loading::after {
+            content: '';
+            display: inline-block;
+            width: 2rem;
+            height: 2rem;
+            border: 3px solid #e5e7eb;
+            border-top: 3px solid #3b82f6;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-left: 1rem;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+     <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2E3WPT0X7J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-2E3WPT0X7J');
+    </script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="home.html" class="brand-link"
+                    style="color: inherit; text-decoration: none; display: flex; align-items: center;">
+                    <img src="assets/icons/sh1.png" alt="shrish Logo" width="39" height="30"
+                        style="margin-right: 10px;">
+                    <span class="brand-text">shrish Associates</span>
+                </a>
+            </div>
+
+            <div class="nav-menu" id="nav-menu">
+                <!-- <a href="home.html" class="nav-link">Home</a> -->
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="projects.html" class="nav-link active">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="ventures.html" class="nav-link">Ventures</a>
+            </div>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero-video">
+        <video autoplay muted loop playsinline class="background-video">
+            <source src="assets/video/8a793af5724d928a82f79e2416a88b98.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay">
+            <h1>Building the Future, One Project at a Time</h1>
+            <p>Experience the excellence of shrish associates</p>
+        </div>
+    </section>
+
+
+    <!-- Project Filters -->
+    <section class="project-filters-section">
+        <div class="container">
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="infrastructure">Infrastructure</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="projects-grid" id="projects-grid">
+                <div class="loading">Loading projects...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div class="project-modal" id="project-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">
+                <webp width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
+                </webp>
+            </button>
+
+            <div class="modal-body" id="modal-body">
+                <!-- Project details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <section class="project-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <webp width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+                        </webp>
+                    </div>
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Residential Projects</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <webp width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z" />
+                        </webp>
+                    </div>
+                    <div class="stat-number" data-target="200">0</div>
+                    <div class="stat-label">Commercial Projects</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <webp width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M17,7H22V17H17V19A1,1 0 0,0 18,20H20V22H16C14.89,22 14,21.1 14,20V17H10V20C10,21.1 9.1,22 8,22H4V20H6A1,1 0 0,0 7,19V17H2V7H7C8.1,7 9,7.9 9,9V10H15V9C15,7.9 15.9,7 17,7Z" />
+                        </webp>
+                    </div>
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Infrastructure Projects</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <webp width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </webp>
+                    </div>
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">Client Satisfaction %</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919176500207?text=Hi%20shrish%20associates%2C%20interested%20in%20your%20Associates%20services!"
+        class="floating-wa-btn" title="Let's Build Something!" target="_blank"
+        style="position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; text-decoration: none; box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4); z-index: 1000; transition: all 0.3s ease;">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Projects data
+        let projectsData = [];
+        let animationObserver;
+
+        // DOM Elements
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectsGrid = document.getElementById('projects-grid');
+        const projectModal = document.getElementById('project-modal');
+        const modalOverlay = document.getElementById('modal-overlay');
+        const modalClose = document.getElementById('modal-close');
+        const modalBody = document.getElementById('modal-body');
+        const navbar = document.getElementById('navbar');
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        // Initialize when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function () {
+            initializeNavigation();
+            initializeAnimations();
+            initializeCounters();
+            initializeProjectFilters();
+            initializeProjectModal();
+            loadProjectsData();
+        });
+
+        // Navigation
+        function initializeNavigation() {
+            if (navToggle && navMenu) {
+                navToggle.addEventListener('click', function () {
+                    navMenu.classList.toggle('active');
+                    navToggle.classList.toggle('active');
+                });
+            }
+
+            if (navbar) {
+                window.addEventListener('scroll', function () {
+                    if (window.scrollY > 50) {
+                        navbar.classList.add('scrolled');
+                    } else {
+                        navbar.classList.remove('scrolled');
+                    }
+                });
+            }
+        }
+
+        // Animation Observer Setup
+        function setupAnimationObserver() {
+            if (animationObserver) return;
+
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            animationObserver = new IntersectionObserver(function (entries, observerInstance) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                        observerInstance.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+        }
+
+        function observeForAnimation(elements) {
+            if (!animationObserver) {
+                setupAnimationObserver();
+            }
+            elements.forEach(el => animationObserver.observe(el));
+        }
+
+        function initializeAnimations() {
+            setupAnimationObserver();
+        }
+
+        // Counter Animation
+        function initializeCounters() {
+            const counterObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateCounter(entry.target);
+                        counterObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            const allCounters = document.querySelectorAll('.stat-number[data-target]');
+            allCounters.forEach(stat => counterObserver.observe(stat));
+        }
+
+        function animateCounter(element) {
+            const target = parseInt(element.getAttribute('data-target'));
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+
+            const timer = setInterval(function () {
+                current += step;
+                if (current >= target) {
+                    current = target;
+                    clearInterval(timer);
+                }
+
+                let displayValue = Math.floor(current);
+                if (target === 98) {
+                    displayValue += '%';
+                } else {
+                    displayValue += '+';
+                }
+                element.textContent = displayValue;
+            }, 16);
+        }
+
+        // Project Filters
+        function initializeProjectFilters() {
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const filter = this.getAttribute('data-filter');
+
+                    // Update active filter button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Filter projects
+                    filterProjects(filter);
+                });
+            });
+        }
+
+        function filterProjects(filter) {
+            if (projectsGrid && projectsData) {
+                let filteredProjects;
+
+                if (filter === 'all') {
+                    filteredProjects = projectsData;
+                } else {
+                    filteredProjects = projectsData.filter(project => project && project.category === filter);
+                }
+
+                let content = '';
+                if (filteredProjects.length > 0) {
+                    content = filteredProjects.map(project => createProjectCard(project)).join('');
+                } else {
+                    content = '<div style="text-align: center; color: #6b7280; padding: 3rem;">No projects found in this category.</div>';
+                }
+                projectsGrid.innerHTML = content;
+
+                // After projects are rendered, observe them for animations
+                const newProjectCards = projectsGrid.querySelectorAll('.project-card');
+                observeForAnimation(newProjectCards);
+            }
+        }
+
+        // Project Modal
+        function initializeProjectModal() {
+            if (!projectModal) return;
+
+            // Close modal events
+            if (modalClose) {
+                modalClose.addEventListener('click', closeProjectModal);
+            }
+
+            if (modalOverlay) {
+                modalOverlay.addEventListener('click', closeProjectModal);
+            }
+
+            // ESC key to close modal
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && projectModal.style.display === 'block') {
+                    closeProjectModal();
+                }
+            });
+
+            // Project card click events
+            document.addEventListener('click', function (e) {
+                const viewProjectBtn = e.target.closest('.view-project');
+                if (viewProjectBtn) {
+                    e.preventDefault();
+                    const projectCard = viewProjectBtn.closest('.project-card');
+                    if (projectCard) {
+                        const projectId = parseInt(projectCard.getAttribute('data-id'));
+                        const project = projectsData.find(p => p.id === projectId);
+                        if (project) {
+                            openProjectModal(project);
+                        }
+                    }
+                }
+            });
+        }
+
+        function openProjectModal(project) {
+            const modalContent = `
+                <div class="project-modal-header">
+                    <img src="${project.image}" alt="${project.title}" style="width: 100%; height: 300px; object-fit: cover;" 
+                         onerror="this.src='https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1200'">
+                </div>
+                <div class="project-modal-content" style="padding: 2rem;">
+                    <div class="project-modal-badge" style="display: inline-block; background: #3b82f6; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.8rem; margin-bottom: 1rem;">${project.type}</div>
+                    <h2 style="font-size: 2rem; color: #1f2937; margin-bottom: 0.5rem;">${project.title}</h2>
+                    <p style="color: #6b7280; margin-bottom: 2rem;"><strong>Location:</strong> ${project.location}</p>
+                    
+                    <div class="project-details" style="margin-bottom: 2rem;">
+                        <h3 style="color: #1f2937; margin-bottom: 1rem;">Project Details</h3>
+                        <p style="color: #6b7280; line-height: 1.6; margin-bottom: 1rem;">
+                            ${project.description || 'This project showcases our commitment to engineering excellence and innovative Associates solutions. Our team delivered exceptional results while maintaining the highest standards of quality and safety.'}
+                        </p>
+                        
+                        <div class="project-features" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.5rem;">
+                            <div class="feature" style="background: #f3f4f6; padding: 1rem; border-radius: 8px;">
+                                <h4 style="color: #1f2937; margin-bottom: 0.5rem;">Timeline</h4>
+                                <p style="color: #6b7280;">Completed on schedule</p>
+                            </div>
+                            <div class="feature" style="background: #f3f4f6; padding: 1rem; border-radius: 8px;">
+                                <h4 style="color: #1f2937; margin-bottom: 0.5rem;">Quality</h4>
+                                <p style="color: #6b7280;">Exceeds industry standards</p>
+                            </div>
+                            <div class="feature" style="background: #f3f4f6; padding: 1rem; border-radius: 8px;">
+                                <h4 style="color: #1f2937; margin-bottom: 0.5rem;">Sustainability</h4>
+                                <p style="color: #6b7280;">Eco-friendly materials</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-actions" style="text-align: center;">
+                        ${project.mapLink ? `<a href="${project.mapLink}" target="_blank" class="btn-secondary" style="display: inline-block; background: #f3f4f6; color: #1f2937; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; margin-right: 1rem;">View Location</a>` : ''}
+                        <a href="contact.html" class="btn-primary" style="display: inline-block; background: #3b82f6; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600;">Start Your Project</a>
+                    </div>
+                </div>
+            `;
+
+            modalBody.innerHTML = modalContent;
+            projectModal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProjectModal() {
+            projectModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Load Projects Data
+        async function loadProjectsData() {
+            try {
+                const response = await fetch('public/projects.json');
+                if (response.ok) {
+                    projectsData = await response.json();
+                    setupProjectsDisplay();
+                } else {
+                    console.warn('Failed to load projects.json. Loading default projects.');
+                    loadDefaultProjects();
+                }
+            } catch (error) {
+                console.error('Error fetching projects.json:', error);
+                loadDefaultProjects();
+            }
+        }
+
+        function loadDefaultProjects() {
+            projectsData = [
+                {
+                    id: 1,
+                    title: "Balaji Medical Centre",
+                    type: "Healthcare Facility",
+                    category: "commercial",
+                    location: "Chennai, Tamil Nadu",
+                    image: "https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=800",
+                    description: "A modern healthcare facility designed for accessibility and efficiency, located in the heart of Chennai.",
+                    featured: true,
+                    mapLink: "https://maps.google.com"
+                },
+                {
+                    id: 2,
+                    title: "Sree Ganesh Mahal",
+                    type: "Event Hall",
+                    category: "commercial",
+                    location: "Poonamallee, Chennai",
+                    image: "https://images.pexels.com/photos/1058277/pexels-photo-1058277.jpeg?auto=compress&cs=tinysrgb&w=800",
+                    description: "A landmark event hall known for hosting weddings and corporate functions with modern facilities and easy accessibility.",
+                    featured: true,
+                    mapLink: "https://maps.google.com"
+                },
+                {
+                    id: 3,
+                    title: "Balaji Medical Centre – Cuddalore",
+                    type: "Healthcare Facility",
+                    category: "commercial",
+                    location: "Cuddalore, Tamil Nadu",
+                    image: "https://images.pexels.com/photos/236380/pexels-photo-236380.jpeg?auto=compress&cs=tinysrgb&w=800",
+                    description: "A modern multi-specialty medical centre in the heart of Cuddalore, known for advanced healthcare services and patient-centric infrastructure.",
+                    featured: true,
+                    mapLink: "https://maps.google.com"
+                },
+                {
+                    id: 4,
+                    title: "Balaji Medical Center – Thoraipakkam",
+                    type: "Healthcare Facility",
+                    category: "infrastructure",
+                    location: "Thoraipakkam, Chennai",
+                    image: "https://images.pexels.com/photos/668300/pexels-photo-668300.jpeg?auto=compress&cs=tinysrgb&w=800",
+                    description: "A well-established medical center serving the Thoraipakkam community with outpatient care, diagnostics, and primary health services.",
+                    featured: false,
+                    mapLink: "https://maps.google.com"
+                },
+                {
+                    id: 5,
+                    title: "Luxury Residential Complex",
+                    type: "Residential Development",
+                    category: "residential",
+                    location: "Velachery, Chennai",
+                    image: "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=800",
+                    description: "Modern residential complex with premium amenities and sustainable design features.",
+                    featured: false,
+                    mapLink: "https://maps.google.com"
+                },
+                {
+                    id: 6,
+                    title: "City Bridge Infrastructure",
+                    type: "Bridge Associates",
+                    category: "infrastructure",
+                    location: "Hyderabad, Telangana",
+                    image: "https://images.pexels.com/photos/325185/pexels-photo-325185.jpeg?auto=compress&cs=tinysrgb&w=800",
+                    description: "A vital infrastructure link connecting major city areas with modern engineering solutions.",
+                    featured: true,
+                    mapLink: "https://maps.google.com"
+                }
+            ];
+            setupProjectsDisplay();
+        }
+
+        function setupProjectsDisplay() {
+            renderInitialProjectsGrid();
+        }
+
+        function renderInitialProjectsGrid() {
+            if (projectsGrid && projectsData) {
+                const activeButton = document.querySelector('.filter-btn.active');
+                let initialFilter = 'all';
+                if (activeButton) {
+                    initialFilter = activeButton.getAttribute('data-filter') || 'all';
+                }
+                filterProjects(initialFilter);
+            }
+        }
+
+        function createProjectCard(project) {
+            return `
+                <div class="project-card" data-category="${project.category}" data-id="${project.id}">
+                    <div class="project-image">
+                        <img src="${project.image}" alt="${project.title}" 
+                             onerror="this.src='https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=800'">
+                        <div class="project-overlay">
+                            <button class="view-project">View Details</button>
+                        </div>
+                        ${project.featured ? '<div style="position: absolute; top: 1rem; left: 1rem; background: #3b82f6; color: white; padding: 0.25rem 0.75rem; border-radius: 1rem; font-size: 0.75rem; font-weight: 600;">Featured</div>' : ''}
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">${project.type}</div>
+                        <h3>${project.title}</h3>
+                        <div class="project-location">📍 ${project.location}</div>
+                        <div class="project-description">${project.description}</div>
+                    </div>
+                </div>
+            `;
+        }
+    </script>
+</body>
+
+</html>

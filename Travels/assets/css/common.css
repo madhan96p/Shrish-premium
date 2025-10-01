@@ -1,0 +1,800 @@
+/* ===================================================================
+   COMMON STYLESHEET (V5 - FINAL) | SHRISH TRAVELS
+   Contains all shared styles for the entire website.
+   =================================================================== */
+
+/* --- 1. Root Variables & Base Styles --- */
+:root {
+    /* Brand Colors */
+    --clr-primary: #1e3a8a;
+    /* Deep Blue */
+    --clr-secondary: #fcd34d;
+    /* Accent Yellow */
+    --clr-accent: #ef4444;
+    /* Red for attention */
+
+    /* Text & Background Colors */
+    --clr-text-light: #f3f4f6;
+    /* Off-white */
+    --clr-text-dark: #1f2937;
+    /* Dark grey */
+    --clr-text-muted: #6b7280;
+    /* Muted grey */
+    --clr-bg-light: #f8f9fa;
+    /* Light page background */
+    --clr-bg-dark: #111827;
+    /* Dark section background */
+
+    /* Universal Styles */
+    --font-primary: 'Poppins', sans-serif;
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --box-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
+    --border-radius: 0.75rem;
+    /* 12px */
+}
+
+/* Base & Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--clr-bg-light);
+    font-family: var(--font-primary);
+    line-height: 1.6;
+    color: var(--clr-text-dark);
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* --- 2. Header --- */
+.header {
+    background-color: transparent;
+    /* Start transparent on mobile */
+    color: var(--clr-text-light);
+    padding: 0.5rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    /* Ensure transition is on the base class */
+}
+
+.header.scrolled {
+    background-color: rgba(17, 24, 39, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.25rem 0;
+}
+
+@media (min-width: 992px) {
+    .header {
+        background-color: rgba(17, 24, 39, 0.85);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: var(--box-shadow);
+    }
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+.logo-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.header-title {
+    font-size: clamp(1.2rem, 4vw, 1.5rem);
+    font-weight: 700;
+}
+
+.header-title .accent {
+    color: var(--clr-secondary);
+}
+
+.desktop-nav {
+    display: none;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    height: 60px;
+}
+
+.desktop-nav .logo {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    background-color: var(--clr-bg-dark);
+    border-radius: 50%;
+    padding: 5px;
+    box-shadow: 0 0 15px rgba(252, 211, 77, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.desktop-nav .logo:hover {
+    transform: translate(-50%, -50%) scale(1.05);
+}
+
+.desktop-nav .logo-icon {
+    width: 65px;
+    height: 65px;
+    display: block;
+}
+
+.desktop-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+.desktop-nav .nav-links-left {
+    justify-content: flex-end;
+    flex: 1;
+    padding-right: 90px;
+}
+
+.desktop-nav .nav-links-right {
+    justify-content: flex-start;
+    flex: 1;
+    padding-left: 90px;
+}
+
+.desktop-nav a {
+    text-decoration: none;
+    color: var(--clr-text-light);
+    font-weight: 600;
+    position: relative;
+    padding: 0.5rem 0;
+    transition: color 0.3s ease;
+}
+
+.desktop-nav a:not(.logo)::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--clr-secondary);
+    transition: width 0.3s ease;
+}
+
+.desktop-nav a:hover:not(.logo) {
+    color: var(--clr-secondary);
+}
+
+.desktop-nav a:hover:not(.logo)::after {
+    width: 100%;
+}
+
+.desktop-nav a.active {
+    color: var(--clr-secondary);
+    font-weight: 700;
+}
+
+.desktop-nav a.active::after {
+    width: 100%;
+}
+
+/* --- 3. Universal Section Styles --- */
+.section {
+    /* Reduced default padding for a mobile-first approach */
+    padding: 3rem 1rem;
+}
+
+.section-title {
+    font-size: clamp(2rem, 6vw, 3rem);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.section-subtitle {
+    font-size: clamp(1rem, 4vw, 1.1rem);
+    text-align: center;
+    color: var(--clr-text-muted);
+    max-width: 600px;
+    margin: 0 auto 3rem auto;
+}
+
+.dark-bg .section-title,
+.dark-bg .section-subtitle {
+    color: #ffffff;
+}
+
+.dark-bg .section-subtitle {
+    color: #d1d5db;
+}
+
+/* --- 4. Universal Form Styles --- */
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    color: var(--clr-text-dark);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--clr-primary);
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+}
+
+/* --- 5. Universal Modal / Pop-up Styles --- */
+.booking-popup,
+.submission-popup,
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.booking-popup:not(.hidden),
+.submission-popup:not(.hidden),
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.popup-content,
+.modal-container {
+    background: #fff;
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    text-align: center;
+    max-width: 450px;
+    width: 90%;
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+}
+
+.booking-popup:not(.hidden) .popup-content,
+.submission-popup:not(.hidden) .popup-content,
+.modal-overlay.active .modal-container {
+    transform: scale(1);
+}
+
+
+/* --- 6. Universal CTA Buttons --- */
+.hero-cta-group,
+.cta-container,
+.faq-footer .hero-cta-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.cta-btn {
+    padding: 0.9rem 2rem;
+    font-weight: 700;
+    border-radius: 50px;
+    text-decoration: none;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 220px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+}
+
+.cta-btn.primary {
+    background: var(--clr-secondary);
+    color: var(--clr-text-dark);
+    box-shadow: 0 0 20px rgba(252, 211, 77, 0.4);
+}
+
+.cta-btn.primary:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 30px rgba(252, 211, 77, 0.5);
+}
+
+.cta-btn.secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+.cta-btn.secondary:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: var(--clr-secondary);
+    transform: translateY(-5px);
+}
+
+.light-bg .cta-btn.secondary {
+    background-color: #ffffff;
+    color: var(--clr-text-dark);
+    border-color: var(--clr-primary);
+}
+
+.light-bg .cta-btn.secondary:hover {
+    background-color: var(--clr-primary);
+    color: #ffffff;
+}
+
+/* --- 7. Universal FAQ Accordion --- */
+.faq-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background-color: #ffffff;
+    border-radius: var(--border-radius);
+    margin-bottom: 1rem;
+    border: 1px solid #e5e7eb;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+    border-color: var(--clr-primary);
+}
+
+.faq-item.active {
+    border-color: var(--clr-primary);
+    box-shadow: var(--box-shadow);
+}
+
+.faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    text-align: left;
+}
+
+.faq-question span {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.faq-question i {
+    font-size: 1.5rem;
+    color: var(--clr-primary);
+    transition: transform 0.4s ease;
+}
+
+.faq-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+}
+
+.faq-content p {
+    padding: 0 1.25rem 1.25rem;
+    margin: 0;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 1.25rem;
+    color: var(--clr-text-muted);
+}
+
+.faq-footer {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.faq-item.active .faq-question i.icon-open {
+    display: none;
+}
+
+.faq-item:not(.active) .faq-question i.icon-close {
+    display: none;
+}
+
+.faq-item.active .faq-question i.icon-close {
+    transform: rotate(180deg);
+}
+
+.dark-bg .faq-item {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.dark-bg .faq-question span {
+    color: #ffffff;
+}
+
+.dark-bg .faq-content p {
+    color: #d1d5db;
+    border-top-color: rgba(255, 255, 255, 0.2);
+}
+
+/* --- 8. Footer --- */
+.footer {
+    background-color: var(--clr-bg-dark);
+    color: var(--clr-text-light);
+    padding: 5rem 0 2rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.footer-brand .logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+.footer-brand p {
+    color: var(--clr-text-light);
+    opacity: 0.8;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    max-width: 350px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer-socials a {
+    color: var(--clr-text-light);
+    font-size: 1.5rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: var(--clr-secondary);
+    transform: translateY(-3px);
+}
+
+.developer-link {
+    font-size: 0.8rem;
+    color: var(--clr-text-muted);
+    text-decoration: none;
+}
+
+.developer-link:hover {
+    color: var(--clr-secondary);
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.footer-links ul,
+.footer-contact ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-links a {
+    color: var(--clr-text-light);
+    opacity: 0.8;
+    text-decoration: none;
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--clr-secondary);
+    padding-left: 5px;
+}
+
+.footer-contact li {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.footer-contact i {
+    color: var(--clr-secondary);
+    font-size: 1.25rem;
+    margin-top: 5px;
+    width: 20px;
+}
+
+.footer-contact div span {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--clr-text-muted);
+}
+
+.footer-contact a,
+.footer-contact address {
+    color: var(--clr-text-light);
+    text-decoration: none;
+    font-style: normal;
+    font-weight: 600;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 2rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--clr-text-muted);
+}
+
+/* --- 9. Mobile Nav & Floating Button --- */
+.mobile-bottom-nav {
+    display: none;
+}
+
+.floating-whatsapp-btn {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    z-index: 999;
+}
+
+.floating-whatsapp-btn a {
+    width: 55px;
+    height: 55px;
+    background-color: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.2rem;
+    box-shadow: var(--box-shadow-hover);
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.floating-whatsapp-btn a:hover {
+    transform: scale(1.1);
+}
+
+/* --- 10. Universal Accessibility Class --- */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+/* --- 11. Responsive Design --- */
+@media (min-width: 640px) {
+
+    .hero-cta-group,
+    .cta-container,
+    .faq-footer .hero-cta-group {
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 768px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .desktop-nav {
+        display: flex;
+    }
+
+    .mobile-logo,
+    .header-title {
+        display: none;
+    }
+
+    .footer-grid {
+        grid-template-columns: 2fr 1fr 1fr 1.5fr;
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 991px) {
+    .desktop-nav {
+        display: none;
+    }
+
+    body {
+        padding-bottom: 65px;
+    }
+
+    .mobile-bottom-nav {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: rgba(17, 24, 39, 0.8);
+        /* Add transparency */
+        backdrop-filter: blur(10px);
+        /* Add glassmorphism effect */
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2);
+        z-index: 1000;
+        justify-content: space-around;
+        padding: 0.5rem 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .mobile-bottom-nav .nav-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-decoration: none;
+        color: #d1d5db;
+        font-size: 0.75rem;
+        font-weight: 500;
+        transition: all 0.2s ease;
+        flex: 1;
+        padding: 0.25rem 0;
+    }
+
+    .mobile-bottom-nav .nav-item.active {
+        color: var(--clr-secondary);
+        transform: translateY(-3px);
+        font-weight: 700;
+        /* Make active text bold */
+    }
+
+    .mobile-bottom-nav .nav-item i {
+        font-size: 1.5rem;
+        margin-bottom: 0.2rem;
+    }
+
+    .mobile-bottom-nav .nav-item.active i {
+        text-shadow: 0 0 10px var(--clr-secondary);
+    }
+
+    .floating-whatsapp-btn {
+        bottom: 80px;
+        right: 1rem;
+    }
+}
+
+.footer-actions { margin: 1.5rem 0; display: flex; flex-direction: column; gap: 1rem; align-items: flex-start; }
+.subscribe-link, .vcf-link { display: inline-flex; align-items: center; gap: 0.5rem; background-color: rgba(255, 255, 255, 0.1); padding: 0.5rem 1rem; border-radius: 50px; color: var(--clr-text-light); font-weight: 500; font-size: 0.9rem; text-decoration: none; transition: all 0.3s ease; }
+.subscribe-link:hover, .vcf-link:hover { background-color: var(--clr-secondary); color: var(--clr-text-dark); }
+
+/* --- 8. Footer (UPDATED STYLES) --- */
+/* ... your existing .footer, .footer-grid, etc. styles remain here ... */
+
+/* NEW styles for the "Important Links" bar */
+.footer-links-bar {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    text-align: center;
+}
+.footer-links-bar hr {
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin-bottom: 2rem;
+}
+.footer-links-bar h3 {
+    color: var(--clr-text-muted);
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+.links-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 1.5rem;
+}
+.links-container a {
+    color: var(--clr-text-light);
+    opacity: 0.8;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: opacity 0.3s ease;
+}
+.links-container a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* UPDATED styles for the footer bottom */
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 2rem;
+    margin-top: 3rem;
+}
+.developer-credit {
+    font-size: 0.8rem;
+}
+
+/* Responsive adjustments for the footer bottom */
+/* @media (min-width: 768px) {
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+} */
+.footer-links .footer-divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 0.75rem 0;
+}

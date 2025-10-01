@@ -1,0 +1,184 @@
+/* ===================================================================
+   CAREER PAGE STYLESHEET | SHRISH TRAVELS
+   Contains styles ONLY for the career page's unique sections.
+   =================================================================== */
+
+/* --- 1. Career Hero Section --- */
+#career-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5rem 1rem;
+    min-height: 50vh;
+    /* --- MODIFIED LINE --- */
+    background: linear-gradient(rgba(17, 24, 39, 0.7), rgba(17, 24, 39, 0.7)),
+        url('https://travels.shrishgroup.com/assets/images/career.webp') no-repeat center center/cover; 
+    color: #ffffff;
+    overflow: hidden;
+}
+
+#career-hero .hero-title {
+    font-size: clamp(2.25rem, 6vw, 3.5rem);
+}
+
+#career-hero .hero-subtitle {
+    font-size: clamp(1rem, 4vw, 1.2rem);
+    max-width: 700px;
+    margin: 1rem auto 2rem;
+}
+
+
+/* --- 2. Benefits Grid --- */
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.benefits-grid .card {
+    background-color: #ffffff;
+    padding: 2rem;
+    text-align: center;
+}
+
+.benefits-grid .icon {
+    font-size: 3rem;
+    padding: 1rem;
+    background: linear-gradient(135deg, var(--clr-primary), #3730a3);
+    color: #ffffff;
+    border-radius: 50%;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    box-shadow: 0 8px 16px rgba(30, 58, 138, 0.2);
+}
+
+
+/* --- 3. Application Section Layout --- */
+.application-layout {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile-first: single column */
+    gap: 2rem;
+}
+
+.application-form-container {
+    background-color: #ffffff;
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    box-shadow: var(--box-shadow);
+    border: 1px solid #e5e7eb;
+}
+
+.application-form-container h3 {
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+    color: var(--clr-primary);
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    padding: 1rem;
+}
+
+
+/* --- 4. Requirements Sidebar --- */
+.requirements-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.info-card {
+    background-color: var(--clr-bg-light);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    border: 1px solid #e5e7eb;
+}
+
+.info-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--clr-text-dark);
+}
+
+.info-card ul, .info-card ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.info-card ul li {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+.info-card ul li i {
+    font-size: 1.25rem;
+    color: var(--clr-primary);
+    margin-top: 4px;
+}
+
+/* Custom styling for the ordered list (process steps) */
+.process-steps {
+    counter-reset: steps-counter;
+}
+
+.process-steps li {
+    counter-increment: steps-counter;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.process-steps li::before {
+    content: counter(steps-counter);
+    background-color: var(--clr-primary);
+    color: #ffffff;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0; /* Prevents the number from shrinking */
+}
+
+/* --- 5. Responsive Adjustments --- */
+@media (min-width: 992px) {
+    .application-layout {
+        grid-template-columns: 1.5fr 1fr; /* Desktop: Two columns */
+        gap: 3rem;
+    }
+}
+
+/* --- 3. Application Section Layout --- */
+.application-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem; /* Tighter gap on mobile */
+}
+.application-form-container, .info-card {
+    padding: 1.5rem; /* Reduced padding for mobile */
+}
+.application-form-container h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+/* --- Responsive Adjustments --- */
+@media (min-width: 992px) {
+    .application-layout {
+        grid-template-columns: 1.5fr 1fr;
+        gap: 3rem;
+    }
+     .application-form-container, .info-card {
+        padding: 2rem; /* Restore padding on desktop */
+    }
+}

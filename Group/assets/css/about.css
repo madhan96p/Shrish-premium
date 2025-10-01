@@ -1,0 +1,157 @@
+/* ===================================================================
+   ABOUT.CSS | SHRISH GROUP
+   - Contains styles ONLY for the About Us page (about.html).
+   =================================================================== */
+
+/* --- 1. Page Header --- */
+.page-header {
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+.page-header h1 {
+    font-size: clamp(2.5rem, 6vw, 3.5rem);
+    margin-bottom: 1rem;
+}
+
+.page-header .subtitle {
+    font-size: clamp(1rem, 3vw, 1.2rem);
+    color: var(--clr-slate);
+    max-width: 600px;
+    margin: 0 auto;
+    font-family: var(--font-body);
+}
+
+/* --- 2. Two-Column Layout (Our Story) --- */
+.two-column-layout {
+    display: grid;
+    grid-template-columns: 1fr; /* Single column on mobile */
+    gap: 2rem;
+    align-items: center;
+}
+
+.two-column-layout .text-content h2 {
+    font-size: 2.25rem;
+    margin-bottom: 1rem;
+}
+
+.two-column-layout .text-content p {
+    margin-bottom: 1rem;
+    color: #4b5563;
+}
+
+.two-column-layout .image-content img {
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+
+/* --- 3. Leadership Section --- */
+.leadership-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Single column on mobile */
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.leader-card {
+    background-color: #1f2937; /* Slightly lighter than the dark bg */
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.leader-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.leader-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 1.5rem;
+    border: 4px solid var(--clr-primary);
+}
+
+.leader-info h4 {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    color: var(--clr-light);
+    margin-bottom: 0.25rem;
+}
+
+.leader-info .leader-title {
+    color: var(--clr-primary);
+    font-weight: 700;
+}
+
+/* --- 4. FAQ Section --- */
+.faq-accordion {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: var(--border-radius);
+    margin-bottom: 1rem;
+    transition: var(--transition-speed);
+}
+
+.faq-item summary {
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding: 1.25rem;
+    cursor: pointer;
+    list-style: none; /* Remove default marker */
+    position: relative;
+    padding-right: 3rem; /* Space for custom icon */
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none; /* Hide marker for Chrome/Safari */
+}
+
+/* Custom open/close icon */
+.faq-item summary::after {
+    content: '+';
+    position: absolute;
+    right: 1.25rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+    color: var(--clr-primary);
+    transition: transform 0.2s ease;
+}
+
+.faq-item[open] summary::after {
+    content: '−';
+    transform: translateY(-50%) rotate(180deg);
+}
+
+.faq-item p {
+    padding: 0 1.25rem 1.25rem;
+    margin: 0;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 1.25rem;
+    color: #4b5563;
+}
+
+
+/* ===================================================================
+   DESKTOP STYLES (for screens 992px and wider)
+   =================================================================== */
+@media (min-width: 992px) {
+    .two-column-layout {
+        grid-template-columns: 1fr 1fr; /* Two columns on desktop */
+        gap: 4rem;
+    }
+
+    .leadership-grid {
+        grid-template-columns: repeat(3, 1fr); /* Three columns on desktop */
+    }
+}

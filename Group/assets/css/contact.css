@@ -1,0 +1,193 @@
+/* ===================================================================
+   CONTACT.CSS | SHRISH GROUP
+   - Contains styles ONLY for the Contact page (contact.html).
+   =================================================================== */
+
+/* --- 1. Contact Grid Layout --- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Single column on mobile */
+    gap: 2rem;
+}
+
+/* --- 2. Form Container & Styles --- */
+.form-container {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h2 {
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.form-container p {
+    color: var(--clr-slate);
+    margin-bottom: 2rem;
+}
+
+#contact-form-group {
+    display: grid;
+    gap: 1.5rem;
+}
+
+#contact-form-group input,
+#contact-form-group textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: var(--border-radius);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: var(--transition-speed);
+}
+
+#contact-form-group input:focus,
+#contact-form-group textarea:focus {
+    outline: none;
+    border-color: var(--clr-primary);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+#contact-form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+/* --- 3. Info Cards Styling --- */
+.info-cards-container {
+    display: grid;
+    gap: 2rem;
+    align-content: start; /* Aligns cards to the top */
+}
+
+.info-card {
+    background-color: #f9fafb;
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    border: 1px solid #e5e7eb;
+}
+
+.info-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.division-contact {
+    margin-bottom: 1.5rem;
+}
+
+.division-contact:last-child {
+    margin-bottom: 0;
+}
+
+.division-contact h4 {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.info-card p,
+.info-card address {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+    color: #4b5563;
+    font-style: normal;
+}
+
+.info-card i {
+    color: var(--clr-primary);
+    font-size: 1.2rem;
+}
+
+.map-container {
+    margin-top: 1.5rem;
+}
+
+.map-container iframe {
+    border-radius: var(--border-radius);
+}
+
+/* --- 4. Submission Popup (adapted from your travels site) --- */
+.submission-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(17, 24, 39, 0.8);
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.submission-popup.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.popup-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 90%;
+    width: 400px;
+}
+
+.popup-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+.popup-icon.success { color: #27ae60; }
+.popup-icon.error { color: #c0392b; }
+
+.popup-title {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.popup-message {
+    color: var(--clr-slate);
+    margin-bottom: 1.5rem;
+}
+
+/* Animation for the "Sending..." spinner */
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+.rotating {
+    animation: rotate 1s linear infinite;
+}
+
+
+/* --- 5. Responsive Media Queries (Desktop) --- */
+@media (min-width: 992px) {
+    .contact-grid {
+        /* Premium layout: Form takes more space */
+        grid-template-columns: 2fr 1.5fr;
+        gap: 3rem;
+    }
+}

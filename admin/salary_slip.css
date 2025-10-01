@@ -1,0 +1,658 @@
+/* ================================== */
+/* --- General Styles & Variables --- */
+/* ================================== */
+:root {
+    --primary-color: #1e40af; /* A deep blue for a professional look */
+    --secondary-color: #4b5563;
+    --success-color: #16a34a;
+    --danger-color: #dc2626;
+    --text-color: #1f2937;
+    --bg-color: #f3f4f6;
+    --border-color: #d1d5db;
+    --input-bg-color: #fff;
+    --font-family: 'Roboto', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    background: var(--bg-color);
+    color: var(--text-color);
+    font-size: 14px;
+    padding: 40px 20px;
+}
+
+/* Hide the printable version on screen */
+.salary-slip-print {
+    display: none;
+}
+
+
+/* =========================== */
+/* --- Main Input Screen --- */
+/* =========================== */
+.salary-slip-screen {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.logo-screen {
+    max-height: 50px;
+}
+
+.header h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.section-header {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin: 25px 0 15px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+/* =========================== */
+/* --- Form & Input Styles --- */
+/* =========================== */
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.earnings-grid {
+    grid-template-columns: 1fr 1.5fr 1.5fr;
+}
+
+.form-group {
+    position: relative;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 18px 12px 6px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: var(--input-bg-color);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group label {
+    position: absolute;
+    top: 14px;
+    left: 13px;
+    font-size: 1rem;
+    color: var(--secondary-color);
+    pointer-events: none;
+    transition: all 0.2s ease;
+    background-color: #ffffff;
+    padding: 0 4px;
+}
+
+.form-group input:focus,
+.form-group input:not(:placeholder-shown) {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(30, 64, 175, 0.2);
+}
+
+.form-group input:focus + label,
+.form-group input:not(:placeholder-shown) + label {
+    top: -9px;
+    left: 10px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--primary-color);
+}
+
+input[readonly] {
+    background-color: #f9fafb;
+    cursor: not-allowed;
+}
+
+/* For inline inputs like 'Qty x Rate' */
+.form-group-inline {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--border-color);
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+.form-group-inline label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary-color);
+}
+.form-group-inline input {
+    width: 100%;
+    border: none;
+    padding: 4px;
+    text-align: center;
+}
+.form-group-inline input:focus {
+    outline: none;
+}
+.form-group-inline span {
+    font-weight: 500;
+}
+
+
+/* ======================== */
+/* --- Signature Area --- */
+/* ======================== */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    gap: 30px;
+}
+
+.signature-area {
+    width: 45%;
+    text-align: center;
+    color: #343a40;
+    font-weight: 500;
+}
+
+.signature-box {
+    border: 2px dashed #d1d5db;
+    border-radius: 8px;
+    height: 120px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--secondary-color);
+    background-color: #f9fafb;
+    transition: background-color 0.2s, border-color 0.2s;
+    overflow: hidden;
+}
+
+.signature-box:hover {
+    background-color: #f3f4f6;
+    border-color: var(--primary-color);
+}
+
+.signature-image {
+    width: 100%;
+    height: 100%;
+    display: none;
+    object-fit: contain;
+}
+
+
+/* ======================== */
+/* --- Action Buttons --- */
+/* ======================== */
+.action-buttons-container {
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.action-button {
+    position: relative;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    outline: none;
+}
+.action-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+.action-button.print { background-color: var(--primary-color); }
+.action-button.reset { background-color: var(--danger-color); }
+.action-button.share { background-color: var(--success-color); } /* Add this line */
+.fab-main { display: none; }
+.action-button .text { display: inline; }
+.action-button .icon { display: none; }
+
+/* Tooltip */
+.action-button::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 125%;
+    padding: 6px 10px;
+    background-color: #333;
+    color: white;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+}
+.action-button:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* ================== */
+/* --- MODALS --- */
+/* ================== */
+#signature-modal, .action-confirm-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(4px);
+    display: none; /* Hidden by default */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+/* ======================== */
+/* --- Toast Notification --- */
+/* ======================== */
+.toast-notification {
+    position: fixed;
+    bottom: -100px; /* Start hidden below the screen */
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #2c3e50;
+    color: white;
+    padding: 16px 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    z-index: 2000;
+    font-size: 16px;
+    font-weight: 500;
+    transition: bottom 0.5s ease-in-out;
+}
+
+.toast-notification.show {
+    bottom: 30px; /* Slide in to view */
+}
+/* Style for when the modal should be active */
+#signature-modal.active, .action-confirm-modal.active {
+    display: flex; /* Use flex to center content */
+    opacity: 1;
+    visibility: visible;
+}
+
+#signature-modal-content, .action-confirm-modal .modal-content {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+#signature-canvas {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+    height: 200px;
+}
+.modal-buttons, .modal-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.modal-buttons button, .modal-actions button {
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+.btn-clear { background-color: var(--secondary-color); color: white; }
+.btn-save { background-color: var(--success-color); color: white; }
+.btn-cancel { background-color: var(--danger-color); color: white; }
+
+.modal-button.cancel { background-color: #eee; color: #333; }
+.modal-button.confirm { background-color: var(--success-color); color: white; }
+
+/* REPLACEMENT for .net-pay-display and its children */
+.net-pay-display {
+    text-align: center;
+    margin-top: 30px;
+    padding: 25px 20px;
+    background: linear-gradient(135deg, var(--primary-color), #2563eb);
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(30, 64, 175, 0.3);
+    transition: transform 0.2s ease;
+}
+
+.net-pay-display:hover {
+    transform: translateY(-3px);
+}
+
+.net-pay-display h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.1rem;
+    font-weight: 400;
+    opacity: 0.9;
+    letter-spacing: 0.5px;
+}
+
+.net-pay-display p {
+    margin: 0;
+    font-size: 2.3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* ================================== */
+/* --- Responsive Mobile Styles --- */
+/* ================================== */
+@media (max-width: 830px) {
+    body {
+        padding: 15px;
+    }
+    .salary-slip-screen {
+        padding: 20px 15px;
+    }
+    .details-grid, .earnings-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer {
+        flex-direction: column;
+    }
+    .signature-area {
+        width: 100%;
+    }
+
+    /* --- UPDATED FAB Styles --- */
+    .action-buttons-container {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        z-index: 1001;
+    }
+
+    .fab-options {
+        position: absolute;
+        bottom: 70px; /* Position above the main FAB */
+        left: 4px;   /* Center align with the main FAB */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px; /* Spacing between buttons */
+    }
+
+    .action-button {
+        width: 48px;
+        height: 48px;
+        padding: 0;
+        border-radius: 50%;
+        transform: scale(0); /* Hide buttons by default */
+        transition: transform 0.2s ease;
+        opacity: 0;
+    }
+
+    .action-button .text { display: none; }
+    .action-button .icon { display: inline; }
+
+    .fab-main {
+        background: var(--primary-color);
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-size: 28px;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease, background-color 0.3s ease;
+        position: relative; /* Keep it in the flow of its container */
+        z-index: 1002;
+    }
+    
+    /* Active State: Show buttons and rotate main FAB */
+    .action-buttons-container.active .fab-options .action-button {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    .action-buttons-container.active .fab-main {
+        transform: rotate(45deg);
+        background-color: var(--danger-color);
+    }
+}
+
+
+/**************************************************************
+ * --- PRINT STYLES - DO NOT EDIT THIS SECTION --- *
+ **************************************************************/
+@media print {
+    body {
+        background-color: #fff;
+        padding: 0;
+        margin: 0;
+        font-size: 10pt;
+        color: #000;
+    }
+
+    .action-buttons-container,
+    #signature-modal,
+    .salary-slip-screen,
+    .action-confirm-modal,
+    .load-code-container {
+        display: none !important;
+    }
+
+    .salary-slip-print {
+        display: block !important;
+        margin: 20px;
+        border: 1px solid #000;
+        padding: 20px;
+    }
+
+    .print-header {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding-bottom: 15px;
+        border-bottom: 2px solid #000;
+    }
+    .logo-print {
+        max-height: 80px;
+    }
+    .company-details {
+        text-align: center;
+        flex-grow: 1;
+    }
+    .company-details h1 { font-size: 1.8em; margin: 0; }
+    .company-details p { margin: 2px 0; font-size: 0.9em; }
+
+    .slip-title {
+        text-align: center;
+        margin: 15px 0;
+    }
+    .slip-title h2 {
+        font-size: 1.3em;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        font-weight: bold;
+    }
+
+    .employee-info-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+        border: 1px solid #000;
+    }
+    .employee-info-table td {
+        padding: 6px 10px;
+        border: 1px solid #000;
+    }
+
+    .main-salary-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+    }
+    .main-salary-table th, .main-salary-table td {
+        border: 1px solid #000;
+        padding: 8px;
+        text-align: left;
+    }
+    .main-salary-table th {
+        background-color: #e5e5e5;
+        font-weight: bold;
+    }
+    .main-salary-table .amount {
+        text-align: right;
+        font-family: monospace;
+    }
+    .main-salary-table tfoot th {
+        background-color: #ccc;
+    }
+
+    .net-payable-section {
+        border: 2px solid #000;
+        padding: 10px;
+        margin-top: 20px;
+    }
+    .net-payable-amount {
+        display: flex;
+        justify-content: space-between;
+        font-size: 1.2em;
+        font-weight: bold;
+    }
+    .net-payable-words {
+        text-align: right;
+        font-style: italic;
+        margin-top: 5px;
+        font-size: 0.9em;
+    }
+
+    .print-footer {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 50px;
+        padding-top: 20px;
+    }
+    .print-signature-box {
+        width: 40%;
+        text-align: center;
+    }
+    .signature-display {
+        display: block;
+        margin: 0 auto 5px auto;
+        height: 40px;
+        border-bottom: 1px solid #000;
+    }
+}
+
+/* NEW: Styles for the Load from Code feature */
+.load-code-container {
+    max-width: 900px;
+    margin: 20px auto;
+    display: flex;
+    gap: 10px;
+    padding: 0 40px;
+}
+
+#share-code-input {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+#load-code-button {
+    padding: 12px 20px;
+    border: none;
+    background-color: var(--success-color);
+    color: white;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+#load-code-button:hover {
+    opacity: 0.9;
+}
+
+/* Make it responsive */
+@media (max-width: 830px) {
+    .load-code-container {
+        flex-direction: column;
+        padding: 0;
+    }
+}
+
+/* --- Button Loader --- */
+#load-code-button .loader {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #fff;
+    border-bottom-color: transparent;
+    border-radius: 50%;
+    display: none; /* Hidden by default */
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+}
+
+#load-code-button.loading .loader {
+    display: inline-block; /* Show loader when button has .loading class */
+}
+
+#load-code-button.loading .button-text {
+    display: none; /* Hide text when loading */
+}
+
+@keyframes rotation {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+} 
+
+/* ADD THIS to salary_slip.css */
+.net-payable-note {
+    text-align: right;
+    font-style: italic;
+    font-size: 0.8em;
+    margin-top: 3px;
+}

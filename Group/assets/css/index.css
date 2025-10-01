@@ -1,0 +1,188 @@
+/* ===================================================================
+   INDEX.CSS | SHRISH GROUP
+   - Contains styles ONLY for the homepage (index.html).
+   - Works in conjunction with common.css.
+   =================================================================== */
+
+/* --- 1. Hero Section --- */
+.hero-section {
+    position: relative;
+    min-height: 90vh; /* A bit less than full screen to hint at content below */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 0;
+    text-align: center;
+    color: var(--clr-light);
+    background: linear-gradient(rgba(17, 24, 39, 0.7), rgba(17, 24, 39, 0.7)), url('../images/general/hero-background.jpg') no-repeat center center/cover;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 8vw, 4.5rem); /* Responsive font size */
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero-title .text-line {
+    display: block; /* Ensures each span is on its own line */
+}
+
+.hero-subtitle {
+    font-size: clamp(1rem, 3vw, 1.25rem);
+    font-family: var(--font-body);
+    max-width: 600px;
+    margin: 0 auto 2.5rem;
+    color: var(--clr-slate);
+}
+
+.hero-buttons {
+    display: flex;
+    flex-direction: column; /* Stack buttons on mobile */
+    gap: 1rem;
+    align-items: center;
+}
+
+
+/* --- 2. Divisions & Ventures Section --- */
+#divisions-and-ventures {
+    padding-bottom: 5rem;
+}
+
+.divisions-grid {
+    display: grid;
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.division-card {
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    transition: var(--transition-speed);
+    color: var(--clr-light);
+    background-size: cover;
+    background-position: center;
+}
+
+.division-card h3 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.division-card p {
+    margin-bottom: 1.5rem;
+    max-width: 500px;
+}
+
+/* Specific styles for each division card */
+.associates-card {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../images/projects/project-complex.webp') no-repeat center center/cover;
+}
+
+.travels-card {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://placehold.co/800x600/CFD2D5/2B2F33?text=Travels+BG') no-repeat center center/cover;
+}
+
+
+.ventures-heading {
+    text-align: center;
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+}
+
+.ventures-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr; /* Single column on mobile */
+}
+
+.venture-card {
+    background-color: #f3f4f6;
+    padding: 2rem 1.5rem;
+    border-radius: var(--border-radius);
+    text-align: center;
+    border: 1px solid #e5e7eb;
+}
+
+.venture-icon {
+    font-size: 2.5rem;
+    color: var(--clr-primary);
+    margin-bottom: 1rem;
+}
+
+
+/* --- 3. Divisions Popup Styling (Content inside the modal) --- */
+.divisions-popup-content h3 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.popup-links {
+    display: flex;
+    flex-direction: column; /* Stack on mobile */
+    gap: 1.5rem;
+}
+
+.popup-card {
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    border: 1px solid #e5e7eb;
+    text-align: center;
+    transition: var(--transition-speed);
+}
+.popup-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border-color: var(--clr-primary);
+}
+
+.popup-card h4 {
+    font-size: 1.5rem;
+    color: var(--clr-dark);
+}
+.popup-card p {
+    color: var(--clr-slate);
+    font-family: var(--font-body);
+}
+
+.divisions-popup-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--clr-slate);
+}
+
+
+/* ===================================================================
+   DESKTOP STYLES (for screens 768px and wider)
+   =================================================================== */
+@media (min-width: 768px) {
+    /* --- Hero Section --- */
+    .hero-section {
+        text-align: left;
+        justify-content: flex-start;
+    }
+    .hero-subtitle {
+        margin: 0 0 2.5rem 0; /* Align left */
+    }
+    .hero-buttons {
+        flex-direction: row; /* Buttons side-by-side */
+        justify-content: flex-start;
+    }
+
+    /* --- Divisions & Ventures --- */
+    .divisions-grid {
+        grid-template-columns: 1fr 1fr; /* Two columns for main divisions */
+    }
+    .ventures-grid {
+        grid-template-columns: repeat(3, 1fr); /* Three columns for ventures */
+    }
+
+    /* --- Popup --- */
+    .popup-links {
+        flex-direction: row; /* Side-by-side on desktop */
+    }
+}

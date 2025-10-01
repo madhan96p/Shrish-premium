@@ -1,0 +1,28 @@
+# ===================================================================
+# NETLIFY CONFIGURATION FILE | SHRISH TRAVELS
+# ===================================================================
+
+# Build settings (for a static site, this is simple)
+[build]
+  publish = "/" # The root folder is the public directory
+
+# --- Redirects ---
+# This rule ensures any page that is not found will show your custom 404.html
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
+
+# --- Headers ---
+# These rules improve security and performance across the entire site.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Prevents your site from being embedded in an iframe on other sites (clickjacking protection)
+    X-Frame-Options = "SAMEORIGIN"
+    # Prevents the browser from trying to guess the content type of a file
+    X-Content-Type-Options = "nosniff"
+    # Modern security policy to control what features the browser can use
+    Permissions-Policy = "geolocation=(), microphone=()"
+    # Controls how much referrer information is sent to other sites
+    Referrer-Policy = "strict-origin-when-cross-origin"

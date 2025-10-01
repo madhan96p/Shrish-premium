@@ -1,0 +1,1202 @@
+[
+    {
+        "origin": "Chennai",
+        "origin_tamil": "சென்னை",
+        "destination": "Pondicherry",
+        "destination_tamil": "புதுச்சேரி",
+        "category": "Chennai",
+        "category_display": "Weekend Getaway",
+        "trip_type": ["Leisure", "Couples", "Family", "Scenic Drive"],
+        "search_keywords": ["puducherry", "pondy", "auroville", "french colony", "ecr road trip", "beach trip"],
+        "duration": "3–4 hours",
+        "distance_km": 150,
+        "image_path": [
+            "chennai-to-pondicherry-1.webp",
+            "chennai-to-pondicherry-2.webp",
+            "chennai-to-pondicherry-3.webp",
+            "chennai-to-pondicherry-4.webp",
+            "chennai-to-pondicherry-5.webp"
+        ],
+        "page_intro": "Embark on a memorable coastal drive down the scenic East Coast Road (ECR) from Chennai to the charming French Quarter of Pondicherry. This popular route is perfect for a weekend escape, offering stunning sea views, beautiful beaches, colonial architecture, and a vibrant spiritual atmosphere in Auroville.",
+        "seo_meta_description": "Book a reliable cab from Chennai to Pondicherry. Enjoy a 3-4 hour scenic ECR drive. Clean cars, safe drivers, and transparent pricing for your perfect weekend getaway.",
+        "best_time_to_visit": "October to March, when the weather is cool and pleasant for sightseeing.",
+        "route_highlights": [
+            "Scenic drive along the East Coast Road (ECR)",
+            "Explore the unique French colonial architecture",
+            "Relax at Promenade Beach and Paradise Beach",
+            "Visit the spiritual community of Auroville",
+            "Enjoy delectable French and local cuisine"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "SUV (Innova, Ertiga)"],
+        "faq": [
+            {
+                "question": "Is the East Coast Road (ECR) safe for travel from Chennai to Pondicherry?",
+                "answer": "Yes, the ECR is a well-maintained and scenic toll road. It's one of the most popular routes for road trips in South India. Our drivers are highly experienced with this route, ensuring a safe and pleasant journey."
+            },
+            {
+                "question": "Can we stop at Mahabalipuram on the way to Pondicherry?",
+                "answer": "Absolutely. Mahabalipuram is directly on the ECR route. We offer flexible packages that allow for sightseeing stops. Please mention this during your booking to customize your trip."
+            }
+        ]
+    },
+    {
+        "origin": "Chennai",
+        "origin_tamil": "சென்னை",
+        "destination": "Tirupati",
+        "destination_tamil": "திருப்பதி",
+        "category": "spiritual",
+        "category_display": "Spiritual Journey",
+        "trip_type": ["Spiritual", "Pilgrimage", "Family"],
+        "search_keywords": ["tirumala", "darshan", "andhra", "balaji", "pilgrimage", "venkateswara temple"],
+        "duration": "3–5 hours",
+        "distance_km": 135,
+        "image_path": [
+            "chennai-to-tirupati-1.webp",
+            "chennai-to-tirupati-2.webp",
+            "chennai-to-tirupati-3.webp",
+            "chennai-to-tirupati-4.webp",
+            "chennai-to-tirupati-5.webp"
+        ],
+        "page_intro": "Undertake a sacred pilgrimage from Chennai to the holy hills of Tirupati. We provide a comfortable, timely, and respectful journey for your darshan at the world-renowned Tirumala Venkateswara Temple, ensuring a peaceful and hassle-free experience.",
+        "seo_meta_description": "Book a safe and reliable taxi from Chennai to Tirupati for your spiritual journey. On-time service for Tirumala darshan. AC cars and professional drivers.",
+        "best_time_to_visit": "September to February, avoiding the peak summer heat and monsoon.",
+        "route_highlights": [
+            "Comfortable travel for Tirumala Temple darshan",
+            "Visit the Padmavathi Temple in Tiruchanur",
+            "Option to stop at Kalahasti Temple",
+            "Hassle-free travel for pilgrims of all ages",
+            "Flexible timings to match your darshan slots"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "SUV for families (Innova)"],
+        "faq": [
+            {
+                "question": "Do you provide wait-and-return packages for Tirupati darshan?",
+                "answer": "Yes, our most popular offering for Tirupati is the 'darshan package', where the driver will wait for you to complete your darshan and return you to Chennai on the same day."
+            },
+            {
+                "question": "Are tolls and the Andhra state permit included in the fare?",
+                "answer": "Our base fare covers the car and driver. Toll charges, the Andhra Pradesh state permit, and parking fees are charged based on actuals to ensure complete transparency."
+            }
+        ]
+    },
+    {
+        "origin": "Chennai",
+        "origin_tamil": "சென்னை",
+        "destination": "Bangalore",
+        "destination_tamil": "பெங்களூரு",
+        "category": "b2b",
+        "category_display": "B2B Travel",
+        "trip_type": ["Business", "Leisure", "IT Corridor"],
+        "search_keywords": ["bengaluru", "it hub", "karnataka", "corporate travel", "electronic city", "airport transfer"],
+        "duration": "5–7 hours",
+        "distance_km": 350,
+        "image_path": [
+            "chennai-to-bangalore-1.webp",
+            "chennai-to-bangalore-2.webp",
+            "chennai-to-bangalore-3.webp",
+            "chennai-to-bangalore-4.webp",
+            "chennai-to-bangalore-5.webp"
+        ],
+        "page_intro": "Travel seamlessly from Chennai to the bustling tech hub of Bangalore. Our premium cab service is the preferred choice for corporate travelers, ensuring you arrive refreshed, on-time, and ready for your business meetings in India's Silicon Valley.",
+        "seo_meta_description": "Professional corporate cab service from Chennai to Bangalore. Ideal for B2B travel. Book a comfortable sedan or SUV for your 5-7 hour journey. Monthly contracts available.",
+        "best_time_to_visit": "Year-round, with September to February being particularly pleasant.",
+        "route_highlights": [
+            "Direct and efficient route via NH48",
+            "Door-to-door service to any location in Bangalore",
+            "Ideal for meetings in Electronic City, Whitefield, or Central Bangalore",
+            "Comfortable seating for working on the go",
+            "A convenient alternative to flights or trains"
+        ],
+        "vehicle_suggestions": ["Sedan for individuals (Etios)", "Premium SUV (Innova Crysta)"],
+        "faq": [
+            {
+                "question": "Is your Chennai to Bangalore cab service suitable for early morning meetings?",
+                "answer": "Yes. We operate 24/7. You can book an overnight or very early morning cab from Chennai to ensure you reach Bangalore in time for your first meeting, avoiding city traffic."
+            },
+            {
+                "question": "Do you offer corporate billing for this route?",
+                "answer": "Absolutely. We provide monthly consolidated billing solutions for our corporate clients, making it easy to manage travel expenses for employees frequently traveling this route."
+            }
+        ]
+    },
+    {
+        "origin": "Chennai",
+        "origin_tamil": "சென்னை",
+        "destination": "Vellore",
+        "destination_tamil": "வேலூர்",
+        "category": "medical",
+        "category_display": "Medical & Spiritual",
+        "trip_type": ["Medical", "Spiritual", "Educational"],
+        "search_keywords": ["cmc hospital", "golden temple", "vit university", "medical trip"],
+        "duration": "2–4 hours",
+        "distance_km": 140,
+        "image_path": [
+            "chennai-to-vellore-1.webp",
+            "chennai-to-vellore-2.webp",
+            "chennai-to-vellore-3.webp",
+            "chennai-to-vellore-4.webp",
+            "chennai-to-vellore-5.webp"
+        ],
+        "page_intro": "Travel with ease and comfort from Chennai to Vellore. Whether you're visiting for medical appointments at the renowned CMC Hospital, seeking blessings at the Sripuram Golden Temple, or for educational purposes at VIT, we provide a reliable and sensitive service tailored to your needs.",
+        "seo_meta_description": "Book a comfortable cab from Chennai to Vellore for CMC hospital visits, the Golden Temple, or VIT. Safe, reliable, and punctual service available 24/7.",
+        "best_time_to_visit": "October to March, for pleasant weather during your visit.",
+        "route_highlights": [
+            "Sensitive and timely service for CMC Hospital appointments",
+            "A spiritual visit to the magnificent Sripuram Golden Temple",
+            "Convenient travel for students and parents visiting VIT University",
+            "Explore the historic Vellore Fort",
+            "Flexible wait-and-return packages available"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "SUV for extra comfort (Innova)"],
+        "faq": [
+            {
+                "question": "How flexible are the timings for hospital visits to CMC?",
+                "answer": "We understand that hospital appointments can be unpredictable. Our drivers are trained to be patient, and our packages can be customized to include flexible waiting times."
+            },
+            {
+                "question": "Is the Sripuram Golden Temple accessible for senior citizens?",
+                "answer": "Yes, the temple complex has facilities like wheelchairs and electric carts. Our cabs can drop you at the nearest point to ensure minimal walking for elderly passengers."
+            }
+        ]
+    },
+    {
+        "origin": "Chennai",
+        "origin_tamil": "சென்னை",
+        "destination": "Madurai",
+        "destination_tamil": "மதுரை",
+        "category": "spiritual",
+        "category_display": "Temple City",
+        "trip_type": ["Spiritual", "Historical", "Family", "Long Distance"],
+        "search_keywords": ["meenakshi amman", "temple city", "athisayam", "jigarthanda", "southern tamil nadu"],
+        "duration": "7–8 hours",
+        "distance_km": 462,
+        "image_path": [
+            "chennai-to-madurai-1.webp",
+            "chennai-to-madurai-2.webp",
+            "chennai-to-madurai-3.webp",
+            "chennai-to-madurai-4.webp",
+            "chennai-to-madurai-5.webp"
+        ],
+        "page_intro": "Embark on a seamless long-distance journey from Chennai to the ancient and vibrant temple city of Madurai. Home to the magnificent Meenakshi Amman Temple, Madurai is a cultural hub with a rich history, bustling markets, and unique culinary delights.",
+        "seo_meta_description": "Travel from Chennai to Madurai in a comfortable AC cab. The 7-8 hour trip is perfect for visiting Meenakshi Temple and exploring the ancient city. Book now.",
+        "best_time_to_visit": "December to February, as the weather is cool and ideal for sightseeing.",
+        "route_highlights": [
+            "Visit the world-famous Meenakshi Amman Temple",
+            "Explore the historic Thirumalai Nayakkar Palace",
+            "A comfortable ride for a long-distance journey",
+            "Taste the authentic Madurai cuisine, including Jigarthanda",
+            "Perfect for spiritual and historical tours"
+        ],
+        "vehicle_suggestions": ["SUV (Innova, Ertiga) for long-distance comfort"],
+        "faq": [
+            {
+                "question": "Is an overnight stop recommended for the Chennai to Madurai trip?",
+                "answer": "While the journey can be completed in one day, some travelers prefer to break the journey in Trichy for a more relaxed experience. We can arrange multi-day trips to accommodate this."
+            },
+            {
+                "question": "Are your cabs equipped for long journeys with children?",
+                "answer": "Yes, our SUVs like the Innova are spacious and comfortable for families. We ensure clean interiors and can accommodate requests for child seats if notified in advance."
+            }
+        ]
+    },
+    {
+        "origin": "Chennai",
+        "origin_tamil": "சென்னை",
+        "destination": "Mahabalipuram",
+        "destination_tamil": "மாமல்லபுரம்",
+        "category": "leisure",
+        "category_display": "Historic Escape",
+        "trip_type": ["Heritage", "Beach", "Day Trip", "Family"],
+        "search_keywords": ["mamallapuram", "shore temple", "ecr", "unesco", "five rathas"],
+        "duration": "1–2 hours",
+        "distance_km": 56,
+        "image_path": [
+            "chennai-to-mahabalipuram-1.webp",
+            "chennai-to-mahabalipuram-2.webp",
+            "chennai-to-mahabalipuram-3.webp",
+            "chennai-to-mahabalipuram-4.webp",
+            "chennai-to-mahabalipuram-5.webp"
+        ],
+        "page_intro": "Take a short and scenic drive along the ECR from Chennai to the historic port city of Mahabalipuram. This UNESCO World Heritage site is famous for its rock-cut temples, shore temples, and vibrant stone carving industry, making it a perfect day trip.",
+        "seo_meta_description": "Book a cab for a day trip from Chennai to Mahabalipuram (Mamallapuram). Explore the Shore Temple, Five Rathas, and more. Flexible half-day and full-day packages available.",
+        "best_time_to_visit": "November to February, for pleasant weather to explore the monuments.",
+        "route_highlights": [
+            "Explore the UNESCO World Heritage monuments",
+            "Visit the iconic Shore Temple by the sea",
+            "Admire the intricate carvings of Arjuna's Penance",
+            "See the monolithic Five Rathas",
+            "Relax on Mahabalipuram's clean beaches"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "Hatchback (Indica)"],
+        "faq": [
+            {
+                "question": "How much time is needed to explore Mahabalipuram?",
+                "answer": "A half-day trip (4-5 hours) is usually sufficient to cover the main attractions. For a more relaxed experience including the beach and shopping, a full-day package is recommended."
+            },
+            {
+                "question": "Are the monument entry fees included in the cab fare?",
+                "answer": "The cab fare covers your transportation. Entry fees to monuments and parking charges are separate and need to be paid by the customer."
+            }
+        ]
+    },
+    {
+        "origin": "Bangalore",
+        "origin_tamil": "பெங்களூரு",
+        "destination": "Mysore",
+        "destination_tamil": "மைசூர்",
+        "category": "leisure",
+        "category_display": "Royal Heritage",
+        "trip_type": ["Heritage", "Leisure", "Weekend", "Family"],
+        "search_keywords": ["mysuru", "mysore palace", "chamundi hills", "brindavan gardens"],
+        "duration": "2–3 hours",
+        "distance_km": 145,
+        "image_path": [
+            "bangalore-to-mysore-1.webp",
+            "bangalore-to-mysore-2.webp",
+            "bangalore-to-mysore-3.webp",
+            "bangalore-to-mysore-4.webp",
+            "bangalore-to-mysore-5.webp"
+        ],
+        "page_intro": "Journey from the modern metropolis of Bangalore to the royal city of Mysore. Thanks to the new expressway, this short trip is now quicker than ever. Explore the opulent Mysore Palace, the serene Brindavan Gardens, and the spiritual Chamundi Hills.",
+        "seo_meta_description": "Fast and comfortable cab service from Bangalore to Mysore via the new expressway. Book a taxi for a 2-3 hour trip to explore Mysore Palace and other attractions.",
+        "best_time_to_visit": "October to February, especially during the Dasara festival in October.",
+        "route_highlights": [
+            "Quick travel via the Bangalore-Mysore Expressway",
+            "Visit the magnificent Mysore Palace",
+            "Seek blessings at the Chamundeshwari Temple on Chamundi Hills",
+            "Enjoy the musical fountain at Brindavan Gardens",
+            "Explore the vibrant Devaraja Market"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "SUV (Innova)"],
+        "faq": [
+            {
+                "question": "What is the best time of day to travel from Bangalore to Mysore?",
+                "answer": "To avoid city traffic in Bangalore, it's best to start either early in the morning (before 7 AM) or after the morning rush hour (around 10 AM)."
+            },
+            {
+                "question": "Can the trip include a visit to Srirangapatna?",
+                "answer": "Yes, Srirangapatna is located just before Mysore and can be easily included in your itinerary. It's a great place to explore Tipu Sultan's Summer Palace and other historical sites."
+            }
+        ]
+    },
+    {
+        "origin": "Bangalore",
+        "origin_tamil": "பெங்களூரு",
+        "destination": "Ooty",
+        "destination_tamil": "ஊட்டி",
+        "category": "hills",
+        "category_display": "Hill Station Escape",
+        "trip_type": ["Hill Station", "Nature", "Leisure", "Couples"],
+        "search_keywords": ["udagamandalam", "nilgiris", "queen of hills", "bandipur", "scenic drive"],
+        "duration": "6–8 hours",
+        "distance_km": 270,
+        "image_path": [
+            "bangalore-to-ooty-1.webp",
+            "bangalore-to-ooty-2.webp",
+            "bangalore-to-ooty-3.webp",
+            "bangalore-to-ooty-4.webp",
+            "bangalore-to-ooty-5.webp"
+        ],
+        "page_intro": "Escape the city buzz with a scenic drive from Bangalore to Ooty, the 'Queen of Hill Stations'. The journey takes you through the wildlife-rich Bandipur and Mudumalai Tiger Reserves before ascending the breathtaking Nilgiri Ghat Roads.",
+        "seo_meta_description": "Book a scenic cab ride from Bangalore to Ooty. Travel through Bandipur Tiger Reserve on a 6-8 hour journey to the Nilgiris. Safe hill drivers and comfortable SUVs available.",
+        "best_time_to_visit": "April to June (summer) and September to November (post-monsoon).",
+        "route_highlights": [
+            "Drive through Bandipur & Mudumalai Tiger Reserves (spot wildlife!)",
+            "Experience the thrilling 36 hairpin bends of the Kalhatty Ghat Road",
+            "Ride the historic Nilgiri Mountain Railway (UNESCO site)",
+            "Boating on Ooty Lake",
+            "Visit the Government Botanical Garden"
+        ],
+        "vehicle_suggestions": ["SUV (Innova, Ertiga) for comfort and hill driving"],
+        "faq": [
+            {
+                "question": "Is it safe to travel through the Bandipur forest area at night?",
+                "answer": "The forest road through Bandipur and Mudumalai is closed to traffic from 9 PM to 6 AM. We plan our trips to ensure we cross this section during daylight hours for safety and the best chance of wildlife sightings."
+            },
+            {
+                "question": "Which route is better: via Masinagudi or Gudalur?",
+                "answer": "The Masinagudi route (Kalhatty Ghat) is shorter but very steep with 36 hairpin bends. It's suitable for experienced drivers and smaller vehicles. The Gudalur route is longer but less steep and recommended for larger vehicles or less confident passengers. Our drivers will choose the safest option based on conditions."
+            }
+        ]
+    },
+    {
+        "origin": "Bangalore",
+        "origin_tamil": "பெங்களூரு",
+        "destination": "Coorg",
+        "destination_tamil": "குடகு",
+        "category": "hills",
+        "category_display": "Coffee Plantations",
+        "trip_type": ["Hill Station", "Nature", "Adventure", "Couples"],
+        "search_keywords": ["kodagu", "madikeri", "coffee estates", "scotland of india", "dubare"],
+        "duration": "5–6 hours",
+        "distance_km": 250,
+        "image_path": [
+            "bangalore-to-coorg-1.webp",
+            "bangalore-to-coorg-2.webp",
+            "bangalore-to-coorg-3.webp",
+            "bangalore-to-coorg-4.webp",
+            "bangalore-to-coorg-5.webp"
+        ],
+        "page_intro": "Journey from Bangalore to the 'Scotland of India', Coorg (Kodagu). This beautiful hill station is renowned for its lush coffee plantations, misty landscapes, spice gardens, and stunning waterfalls. A perfect retreat for nature lovers and adventure seekers.",
+        "seo_meta_description": "Book a refreshing cab journey from Bangalore to Coorg (Kodagu). Explore coffee plantations, waterfalls, and more on a 5-6 hour road trip. Book your weekend escape now.",
+        "best_time_to_visit": "September to June. The monsoon season (July-August) is also beautiful but can have heavy rainfall.",
+        "route_highlights": [
+            "Explore sprawling coffee and spice plantations",
+            "Visit the scenic Abbey Falls and Iruppu Falls",
+            "Enjoy panoramic views from Raja's Seat",
+            "Experience the Dubare Elephant Camp",
+            "Discover the Namdroling Monastery (Golden Temple) at Bylakuppe"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "SUV for larger groups (Innova)"],
+        "faq": [
+            {
+                "question": "Can we visit the Namdroling Monastery (Golden Temple) on the way to Coorg?",
+                "answer": "Yes, the monastery at Bylakuppe is a popular and highly recommended stop on the way from Bangalore. We can easily incorporate it into your travel plan."
+            },
+            {
+                "question": "Are the roads to Coorg safe during the monsoon?",
+                "answer": "While the roads are generally well-maintained, heavy monsoons can sometimes lead to slippery conditions or minor landslides. Our professional drivers are experienced in hill driving and prioritize safety above all, taking necessary precautions during such weather."
+            }
+        ]
+    },
+    {
+        "origin": "Bangalore",
+        "origin_tamil": "பெங்களூரு",
+        "destination": "Hyderabad",
+        "destination_tamil": "ஹைதராபாத்",
+        "category": "b2b",
+        "category_display": "Interstate B2B",
+        "trip_type": ["Business", "Long Distance", "Leisure"],
+        "search_keywords": ["telangana", "charminar", "it hub", "gachibowli", "long haul"],
+        "duration": "8–10 hours",
+        "distance_km": 570,
+        "image_path": [
+            "bangalore-to-hyderabad-1.webp",
+            "bangalore-to-hyderabad-2.webp",
+            "bangalore-to-hyderabad-3.webp",
+            "bangalore-to-hyderabad-4.webp",
+            "bangalore-to-hyderabad-5.webp"
+        ],
+        "page_intro": "Connect two of South India's largest tech hubs with our premium long-distance cab service from Bangalore to Hyderabad. Ideal for corporate executives, our comfortable vehicles make the long journey productive and relaxing, ensuring you arrive ready for business.",
+        "seo_meta_description": "Premium long-distance cab from Bangalore to Hyderabad. Safe, comfortable, and reliable service for B2B and corporate travel. Book your 8-10 hour journey today.",
+        "best_time_to_visit": "October to March to enjoy the city's attractions in pleasant weather.",
+        "route_highlights": [
+            "Comfortable and safe long-haul travel on NH44",
+            "Ideal for reaching business districts like Gachibowli and HITEC City",
+            "A convenient door-to-door alternative to flights",
+            "Ample space for luggage and work essentials",
+            "Option for an overnight journey to save a business day"
+        ],
+        "vehicle_suggestions": ["Premium SUV (Innova Crysta)", "Sedan for single travelers (Etios)"],
+        "faq": [
+            {
+                "question": "Are there clean and safe rest stops on the Bangalore-Hyderabad highway?",
+                "answer": "Yes, National Highway 44 is a major corridor with numerous well-maintained rest stops, food courts, and clean restroom facilities at regular intervals. Our drivers are familiar with the best ones."
+            },
+            {
+                "question": "Can I work on my laptop during the journey?",
+                "answer": "Absolutely. Our sedans and SUVs provide a smooth ride, and we can provide vehicles with charging points upon request, making it easy for you to stay productive throughout the trip."
+            }
+        ]
+    },
+    {
+        "origin": "Coimbatore",
+        "origin_tamil": "கோயம்புத்தூர்",
+        "destination": "Ooty",
+        "destination_tamil": "ஊட்டி",
+        "category": "hills",
+        "category_display": "Hill Station Gateway",
+        "trip_type": ["Hill Station", "Nature", "Leisure", "Family"],
+        "search_keywords": ["kovai", "nilgiris", "udagamandalam", "mettupalayam", "toy train"],
+        "duration": "3–4 hours",
+        "distance_km": 86,
+        "image_path": [
+            "coimbatore-to-ooty-1.webp",
+            "coimbatore-to-ooty-2.webp",
+            "coimbatore-to-ooty-3.webp",
+            "coimbatore-to-ooty-4.webp",
+            "coimbatore-to-ooty-5.webp"
+        ],
+        "page_intro": "The classic hill station escape from Coimbatore. Our cabs provide a beautiful, winding drive from the plains, through Mettupalayam, and up the scenic ghat roads to the cool, misty tea gardens of Ooty. A perfect and quick getaway for residents and visitors alike.",
+        "seo_meta_description": "The best way to travel from Coimbatore to Ooty. Book a cab for a scenic 3-4 hour journey to the Queen of Hills. Safe and experienced hill drivers.",
+        "best_time_to_visit": "April to June for pleasant summers, and September to November for lush greenery.",
+        "route_highlights": [
+            "The most popular gateway to the Nilgiri hills",
+            "Stunning views as you ascend the ghat roads",
+            "Option to coordinate with the Nilgiri Mountain Railway schedule from Mettupalayam",
+            "A quick escape from the city's heat",
+            "Visit Coonoor and other nearby attractions"
+        ],
+        "vehicle_suggestions": ["SUV (Innova, Ertiga)", "Sedan (Dzire)"],
+        "faq": [
+            {
+                "question": "Can you pick us up from Coimbatore Airport (CJB) and go directly to Ooty?",
+                "answer": "Yes, this is a very common request. We offer direct airport pickup services from Coimbatore Airport to your hotel or resort in Ooty, ensuring a seamless start to your vacation."
+            },
+            {
+                "question": "Is it better to book a one-way or round-trip cab to Ooty?",
+                "answer": "For a weekend trip, a round-trip package is often more economical and convenient, as it includes local sightseeing in Ooty as well. For longer stays, a one-way drop-off might be more suitable."
+            }
+        ]
+    },
+    {
+        "origin": "Coimbatore",
+        "origin_tamil": "கோயம்புத்தூர்",
+        "destination": "Kodaikanal",
+        "destination_tamil": "கொடைக்கானல்",
+        "category": "hills",
+        "category_display": "Princess of Hills",
+        "trip_type": ["Hill Station", "Nature", "Couples", "Family"],
+        "search_keywords": ["kovai", "palani hills", "kodai lake", "princess of hill stations"],
+        "duration": "4–5 hours",
+        "distance_km": 175,
+        "image_path": [
+            "coimbatore-to-kodaikanal-1.webp",
+            "coimbatore-to-kodaikanal-2.webp",
+            "coimbatore-to-kodaikanal-3.webp",
+            "coimbatore-to-kodaikanal-4.webp",
+            "coimbatore-to-kodaikanal-5.webp"
+        ],
+        "page_intro": "Journey from the industrial hub of Coimbatore to the serene 'Princess of Hill Stations', Kodaikanal. The route passes through Palani before ascending the scenic Palani Hills, offering a tranquil escape to misty valleys, serene lakes, and beautiful waterfalls.",
+        "seo_meta_description": "Book a safe and scenic taxi from Coimbatore to Kodaikanal. A 4-5 hour comfortable journey to the serene lakes and valleys of Kodai. Experienced hill drivers.",
+        "best_time_to_visit": "September to May, avoiding the peak monsoon season.",
+        "route_highlights": [
+            "Enjoy boating on the star-shaped Kodai Lake",
+            "Walk along the beautiful Coaker's Walk for panoramic views",
+            "Explore the Guna Caves and Pillar Rocks",
+            "Visit the serene Bryant Park",
+            "A refreshing drive through the Palani Hills"
+        ],
+        "vehicle_suggestions": ["SUV (Innova, Ertiga) for comfort on hill roads"],
+        "faq": [
+            {
+                "question": "Can we visit Palani Temple on the way to Kodaikanal?",
+                "answer": "Yes, the route from Coimbatore goes via Palani. We can arrange for a stop to visit the Palani Murugan Temple. Please allocate a few extra hours for this in your travel plan."
+            },
+            {
+                "question": "How are the road conditions to Kodaikanal?",
+                "answer": "The ghat road to Kodaikanal is well-maintained but has numerous sharp turns. Our drivers are skilled in navigating these roads safely, ensuring a smooth ride for you."
+            }
+        ]
+    },
+    {
+        "origin": "Coimbatore",
+        "origin_tamil": "கோயம்புத்தூர்",
+        "destination": "Munnar",
+        "destination_tamil": "மூணார்",
+        "category": "hills",
+        "category_display": "Tea Gardens of Kerala",
+        "trip_type": ["Hill Station", "Nature", "Couples", "Interstate"],
+        "search_keywords": ["kerala", "tea estates", "idukki", "scenic", "road trip", "gods own country"],
+        "duration": "4–5 hours",
+        "distance_km": 160,
+        "image_path": [
+            "coimbatore-to-munnar-1.webp",
+            "coimbatore-to-munnar-2.webp",
+            "coimbatore-to-munnar-3.webp",
+            "coimbatore-to-munnar-4.webp",
+            "coimbatore-to-munnar-5.webp"
+        ],
+        "page_intro": "Embark on a breathtaking journey from the plains of Coimbatore to the rolling tea gardens of Munnar in Kerala. This scenic route takes you through dense forests and waterfalls as you ascend into one of India's most famous hill stations, renowned for its emerald-green tea estates.",
+        "seo_meta_description": "Book a stunning cab ride from Coimbatore to Munnar. A 4-5 hour journey to the heart of Kerala's tea country. Experienced hill drivers and comfortable vehicles.",
+        "best_time_to_visit": "September to March for pleasant weather and clear skies.",
+        "route_highlights": [
+            "Drive through endless expanses of lush tea gardens",
+            "Visit the Mattupetty Dam and Echo Point",
+            "Explore Eravikulam National Park, home of the Nilgiri Tahr",
+            "Learn about tea processing at the Tata Tea Museum",
+            "Enjoy stunning views and photo opportunities at every turn"
+        ],
+        "vehicle_suggestions": ["SUV (Innova, Ertiga) for navigating hill roads"],
+        "faq": [
+            {
+                "question": "Is the road from Coimbatore to Munnar steep?",
+                "answer": "The route involves ghat sections with winding roads, but it is not excessively steep. It's a very scenic drive, and our experienced hill drivers ensure a safe and comfortable journey."
+            },
+            {
+                "question": "Are there good restaurants on the way to Munnar?",
+                "answer": "While the options are limited once you enter the ghat section, there are good restaurants in Udumalpet before the ascent begins. We recommend having a meal or packing snacks before you start the climb."
+            }
+        ]
+    },
+    {
+        "origin": "Madurai",
+        "origin_tamil": "மதுரை",
+        "destination": "Rameswaram",
+        "destination_tamil": "ராமேஸ்வரம்",
+        "category": "spiritual",
+        "category_display": "Holy Island Pilgrimage",
+        "trip_type": ["Spiritual", "Pilgrimage", "Coastal", "Family"],
+        "search_keywords": ["ramanathaswamy temple", "pamban bridge", "dhanushkodi", "holy dip"],
+        "duration": "3–4 hours",
+        "distance_km": 175,
+        "image_path": [
+            "madurai-to-rameswaram-1.webp",
+            "madurai-to-rameswaram-2.webp",
+            "madurai-to-rameswaram-3.webp",
+            "madurai-to-rameswaram-4.webp",
+            "madurai-to-rameswaram-5.webp"
+        ],
+        "page_intro": "A deeply spiritual journey from the temple city of Madurai to the holy island of Rameswaram. This significant pilgrimage route culminates in a stunning drive over the Pamban Bridge, leading to the ancient Ramanathaswamy Temple, one of the Char Dhams.",
+        "seo_meta_description": "Book a cab from Madurai to Rameswaram for a sacred pilgrimage. A 3-4 hour comfortable drive to the Ramanathaswamy Temple. Day trip packages available.",
+        "best_time_to_visit": "October to April for pleasant weather.",
+        "route_highlights": [
+            "Experience the thrilling drive over the Pamban Sea Bridge",
+            "Darshan at the Ramanathaswamy Temple and its 22 holy wells",
+            "Visit Dhanushkodi, the 'Ghost Town' at the tip of the island",
+            "Explore the APJ Abdul Kalam Memorial",
+            "A key part of the Char Dham pilgrimage circuit"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "SUV (Innova)"],
+        "faq": [
+            {
+                "question": "Are private vehicles allowed in Dhanushkodi?",
+                "answer": "Private cabs are allowed up to a certain checkpoint. To reach the final point (Arichal Munai), you need to hire authorized 4x4 vehicles available locally. Our driver will guide you on this."
+            },
+            {
+                "question": "How much time is required for the temple visit and holy dip?",
+                "answer": "The entire process, including the Agnitheertham sea bath and the 22 well baths inside the temple, can take 2-3 hours. We recommend planning for at least half a day in Rameswaram."
+            }
+        ]
+    },
+    {
+        "origin": "Madurai",
+        "origin_tamil": "மதுரை",
+        "destination": "Kanyakumari",
+        "destination_tamil": "கன்னியாகுமரி",
+        "category": "leisure",
+        "category_display": "Southern Tip of India",
+        "trip_type": ["Scenic", "Leisure", "Spiritual", "Family"],
+        "search_keywords": ["southernmost tip", "vivekananda rock", "thiruvalluvar statue", "sunrise", "sunset"],
+        "duration": "4–5 hours",
+        "distance_km": 245,
+        "image_path": [
+            "madurai-to-kanyakumari-1.webp",
+            "madurai-to-kanyakumari-2.webp",
+            "madurai-to-kanyakumari-3.webp",
+            "madurai-to-kanyakumari-4.webp",
+            "madurai-to-kanyakumari-5.webp"
+        ],
+        "page_intro": "Journey from the cultural capital of Madurai to the Land's End, Kanyakumari. This scenic drive takes you to the southernmost tip of mainland India, where you can witness the breathtaking confluence of the Arabian Sea, the Bay of Bengal, and the Indian Ocean.",
+        "seo_meta_description": "Book a scenic cab drive from Madurai to Kanyakumari. A 4-5 hour journey to witness the stunning sunrise, sunset, and Vivekananda Rock Memorial.",
+        "best_time_to_visit": "October to March for clear skies and the best views.",
+        "route_highlights": [
+            "Witness the spectacular sunrise and sunset over the sea",
+            "Visit the Vivekananda Rock Memorial and Thiruvalluvar Statue",
+            "Experience the Triveni Sangam, the confluence of three oceans",
+            "Explore the Kanyakumari Amman Temple",
+            "A memorable trip to the tip of India"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "SUV (Innova)"],
+        "faq": [
+            {
+                "question": "What is the best time to reach Kanyakumari for sunrise?",
+                "answer": "To catch the sunrise, you need to be there by 5:45 AM. We offer early morning departures from Madurai (around 1 AM) to ensure you arrive on time for this magical experience."
+            },
+            {
+                "question": "How do we get to the Vivekananda Rock Memorial?",
+                "answer": "There is a regular ferry service that takes visitors from the mainland to the rock memorial. The ferry terminal is a short walk from the main parking area where our cab will be."
+            }
+        ]
+    },
+    {
+        "origin": "Madurai",
+        "origin_tamil": "மதுரை",
+        "destination": "Kodaikanal",
+        "destination_tamil": "கொடைக்கானல்",
+        "category": "hills",
+        "category_display": "Hill Station Retreat",
+        "trip_type": ["Hill Station", "Nature", "Leisure", "Couples"],
+        "search_keywords": ["kodai lake", "princess of hills", "getaway", "scenic"],
+        "duration": "3–4 hours",
+        "distance_km": 116,
+        "image_path": [
+            "madurai-to-kodaikanal-1.webp",
+            "madurai-to-kodaikanal-2.webp",
+            "madurai-to-kodaikanal-3.webp",
+            "madurai-to-kodaikanal-4.webp",
+            "madurai-to-kodaikanal-5.webp"
+        ],
+        "page_intro": "Escape the heat of the plains with a refreshing drive from the historic city of Madurai up to Kodaikanal, the 'Princess of Hill Stations'. This short journey offers a dramatic change in scenery, from ancient temples to misty mountains and serene forests.",
+        "seo_meta_description": "Book a cab from Madurai to Kodaikanal for a quick hill station getaway. Enjoy a 3-4 hour scenic drive to the 'Princess of Hills'. Safe and reliable taxis.",
+        "best_time_to_visit": "September to May.",
+        "route_highlights": [
+            "A quick and popular weekend getaway from Madurai",
+            "Enjoy the cool climate and fresh mountain air",
+            "Go cycling or boating on the iconic Kodai Lake",
+            "Enjoy breathtaking views from Coaker's Walk and Pillar Rocks",
+            "A beautiful drive up the ghat section"
+        ],
+        "vehicle_suggestions": ["SUV (Innova, Ertiga) for hill comfort", "Sedan (Dzire, Etios)"],
+        "faq": [
+            {
+                "question": "Is the ghat road from Madurai to Kodaikanal safe?",
+                "answer": "Yes, the road is well-maintained. However, it is a winding ghat road. Our drivers are very experienced with this route and prioritize a safe and comfortable ascent and descent."
+            },
+            {
+                "question": "Can we find good food options on the way?",
+                "answer": "The best food options are in Madurai before you start the climb. There are smaller eateries on the way, but for a proper meal, it's best to eat before you leave or once you reach Kodaikanal."
+            }
+        ]
+    },
+    {
+        "origin": "Kochi",
+        "origin_tamil": "கொச்சி",
+        "destination": "Munnar",
+        "destination_tamil": "மூணார்",
+        "category": "hills",
+        "category_display": "Tea Garden Paradise",
+        "trip_type": ["Hill Station", "Nature", "Honeymoon", "Leisure"],
+        "search_keywords": ["cochin", "tea plantations", "kerala", "idukki", "honeymoon spot"],
+        "duration": "4–5 hours",
+        "distance_km": 130,
+        "image_path": [
+            "kochi-to-munnar-1.webp",
+            "kochi-to-munnar-2.webp",
+            "kochi-to-munnar-3.webp",
+            "kochi-to-munnar-4.webp",
+            "kochi-to-munnar-5.webp"
+        ],
+        "page_intro": "The quintessential Kerala road trip! Journey from the coastal city of Kochi into the heart of 'God's Own Country', Munnar. This incredibly scenic drive takes you past waterfalls and spice plantations, culminating in the vast, emerald-green tea estates that blanket the hills.",
+        "seo_meta_description": "Book the most scenic cab journey from Kochi (Cochin) to Munnar. A 4-5 hour drive through waterfalls and spice gardens to the tea plantations of Kerala.",
+        "best_time_to_visit": "September to March for the most pleasant weather.",
+        "route_highlights": [
+            "One of the most scenic drives in South India",
+            "Stop at Cheeyappara and Valara waterfalls on the way",
+            "Visit a spice plantation to see how cardamom and pepper are grown",
+            "Enjoy panoramic views of the tea gardens from various viewpoints",
+            "Perfect for nature lovers, photographers, and honeymooners"
+        ],
+        "vehicle_suggestions": ["SUV (Innova, Ertiga) for hill roads", "Sedan (Dzire, Etios)"],
+        "faq": [
+            {
+                "question": "Can you arrange a pickup from Cochin International Airport (COK)?",
+                "answer": "Yes, we provide direct pickups from Cochin Airport to your hotel in Munnar. It's the most convenient way to start your Kerala vacation right after you land."
+            },
+            {
+                "question": "How many days are recommended for a Munnar trip?",
+                "answer": "We recommend a minimum of 2 nights (3 days) in Munnar to comfortably explore the main attractions like the tea museum, Mattupetty Dam, and Eravikulam National Park without rushing."
+            }
+        ]
+    },
+    {
+        "origin": "Kochi",
+        "origin_tamil": "கொச்சி",
+        "destination": "Alleppey",
+        "destination_tamil": "ஆலப்புழா",
+        "category": "leisure",
+        "category_display": "Backwater Paradise",
+        "trip_type": ["Backwaters", "Leisure", "Family", "Couples"],
+        "search_keywords": ["alappuzha", "houseboat", "kerala backwaters", "venice of the east", "day cruise"],
+        "duration": "1–2 hours",
+        "distance_km": 60,
+        "image_path": [
+            "kochi-to-alleppey-1.webp",
+            "kochi-to-alleppey-2.webp",
+            "kochi-to-alleppey-3.webp",
+            "kochi-to-alleppey-4.webp",
+            "kochi-to-alleppey-5.webp"
+        ],
+        "page_intro": "Experience the world-famous Kerala backwaters with a short and comfortable drive from the bustling city of Kochi to Alleppey (Alappuzha). Known as the 'Venice of the East', Alleppey is the gateway to a serene network of canals, lagoons, and tranquil houseboat cruises.",
+        "seo_meta_description": "Quick and easy cab booking from Kochi to Alleppey (Alappuzha). Your 1-2 hour journey to the heart of the Kerala backwaters and houseboat cruises starts here.",
+        "best_time_to_visit": "November to February, when the weather is dry and pleasant for houseboat stays.",
+        "route_highlights": [
+            "Gateway to the iconic Kerala backwaters",
+            "Experience an overnight or day cruise on a traditional houseboat",
+            "Relax on the beautiful Marari Beach nearby",
+            "Witness the serene village life along the canals",
+            "Enjoy fresh, local Keralan cuisine"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "Hatchback (Indica)"],
+        "faq": [
+            {
+                "question": "Can you drop us directly at our houseboat boarding point?",
+                "answer": "Yes, absolutely. We will coordinate with you for the exact location of your houseboat operator's boarding point in Alleppey and ensure a timely drop-off."
+            },
+            {
+                "question": "Is it better to book a day cruise or an overnight houseboat stay?",
+                "answer": "A day cruise (typically 4-5 hours) gives you a good glimpse of the backwaters. An overnight stay is a more immersive experience, allowing you to see the sunset and sunrise over the tranquil waters and enjoy authentic meals on board."
+            }
+        ]
+    },
+    {
+        "origin": "Kochi",
+        "origin_tamil": "கொச்சி",
+        "destination": "Thekkady",
+        "destination_tamil": "தேக்கடி",
+        "category": "nature",
+        "category_display": "Wildlife Sanctuary",
+        "trip_type": ["Wildlife", "Nature", "Adventure", "Spices"],
+        "search_keywords": ["periyar", "wildlife sanctuary", "kumily", "spice plantations", "elephant ride"],
+        "duration": "4–5 hours",
+        "distance_km": 155,
+        "image_path": [
+            "kochi-to-thekkady-1.webp",
+            "kochi-to-thekkady-2.webp",
+            "kochi-to-thekkady-3.webp",
+            "kochi-to-thekkady-4.webp",
+            "kochi-to-thekkady-5.webp"
+        ],
+        "page_intro": "A journey for the wild at heart, from coastal Kochi to the spice-scented hills of Thekkady. The main attraction is the Periyar Wildlife Sanctuary, where you can take a boat safari on Periyar Lake to spot elephants, deer, and a variety of birds in their natural habitat.",
+        "seo_meta_description": "Book a cab from Kochi to Thekkady for an amazing wildlife adventure. A 4-5 hour drive to Periyar Wildlife Sanctuary. Explore spice plantations and enjoy a boat safari.",
+        "best_time_to_visit": "September to April for wildlife spotting and pleasant weather.",
+        "route_highlights": [
+            "Boat safari on Periyar Lake inside the wildlife sanctuary",
+            "Take a guided tour of a local spice plantation",
+            "Enjoy an elephant ride through the forest",
+            "Witness a traditional Kathakali or Kalaripayattu performance",
+            "Aromatic journey through the Cardamom Hills"
+        ],
+        "vehicle_suggestions": ["SUV (Innova, Ertiga) for comfort on hilly roads"],
+        "faq": [
+            {
+                "question": "How can I book the boat safari at Periyar Lake?",
+                "answer": "Safari tickets can be booked online in advance through the Kerala Forest Department website, which is highly recommended to avoid long queues. You can also buy them at the counter, but they sell out quickly."
+            },
+            {
+                "question": "Is wildlife sighting guaranteed on the boat safari?",
+                "answer": "While Periyar has a high density of wildlife, sightings are a matter of chance and cannot be guaranteed. The best chances are during the early morning and late afternoon safaris, especially in the dry season when animals come to the lake for water."
+            }
+        ]
+    },
+    {
+        "origin": "Trivandrum",
+        "origin_tamil": "திருவனந்தபுரம்",
+        "destination": "Kanyakumari",
+        "destination_tamil": "கன்னியாகுமரி",
+        "category": "leisure",
+        "category_display": "Interstate Day Trip",
+        "trip_type": ["Scenic", "Spiritual", "Day Trip", "Interstate"],
+        "search_keywords": ["thiruvananthapuram", "southern tip", "padmanabhapuram palace", "suchindram"],
+        "duration": "2–3 hours",
+        "distance_km": 90,
+        "image_path": [
+            "trivandrum-to-kanyakumari-1.webp",
+            "trivandrum-to-kanyakumari-2.webp",
+            "trivandrum-to-kanyakumari-3.webp",
+            "trivandrum-to-kanyakumari-4.webp",
+            "trivandrum-to-kanyakumari-5.webp"
+        ],
+        "page_intro": "A popular interstate day trip from Kerala's capital, Trivandrum, to the southernmost tip of India, Kanyakumari. This short drive allows you to visit key historical sites en route before witnessing the majestic confluence of the three oceans.",
+        "seo_meta_description": "Book a perfect day trip cab from Trivandrum to Kanyakumari. Visit Padmanabhapuram Palace and Suchindram Temple on the way. A 2-3 hour journey.",
+        "best_time_to_visit": "October to March for the clearest views and pleasant weather.",
+        "route_highlights": [
+            "Visit the magnificent Padmanabhapuram Palace, a masterpiece of wooden architecture",
+            "Explore the Suchindram Thanumalayan Temple",
+            "Witness the stunning sunrise or sunset at Kanyakumari",
+            "Take a ferry to the Vivekananda Rock Memorial",
+            "A seamless interstate travel experience"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "SUV (Innova)"],
+        "faq": [
+            {
+                "question": "Is Padmanabhapuram Palace open every day?",
+                "answer": "The palace is open on all days except Mondays and national holidays. It's a must-visit attraction, so we plan our day trips to ensure you can explore it."
+            },
+            {
+                "question": "What is the Tamil Nadu state permit process for a cab from Kerala?",
+                "answer": "You don't have to worry about it. Our commercial vehicles have the necessary permits for interstate travel, and the cost is included in your trip package for a hassle-free journey."
+            }
+        ]
+    },
+    {
+        "origin": "Trichy",
+        "origin_tamil": "திருச்சி",
+        "destination": "Thanjavur",
+        "destination_tamil": "தஞ்சாவூர்",
+        "category": "spiritual",
+        "category_display": "Heritage Trip",
+        "trip_type": ["Heritage", "Spiritual", "Day Trip", "Historical"],
+        "search_keywords": ["tanjore", "brihadeeswarar", "big temple", "chola kingdom", "art gallery"],
+        "duration": "1–2 hours",
+        "distance_km": 60,
+        "image_path": [
+            "trichy-to-thanjavur-1.webp",
+            "trichy-to-thanjavur-2.webp",
+            "trichy-to-thanjavur-3.webp",
+            "trichy-to-thanjavur-4.webp",
+            "trichy-to-thanjavur-5.webp"
+        ],
+        "page_intro": "Explore the rich cultural heritage of the Chola dynasty with a short and easy trip from Trichy to Thanjavur (Tanjore). This route is perfect for history buffs and spiritual seekers wanting to visit the magnificent Brihadeeswarar Temple, a UNESCO World Heritage site.",
+        "seo_meta_description": "Book a cab from Trichy to Thanjavur for a heritage day trip. A 1-2 hour drive to the famous Big Temple (Brihadeeswarar). Full-day packages available.",
+        "best_time_to_visit": "October to March for comfortable outdoor exploration.",
+        "route_highlights": [
+            "Visit the awe-inspiring Brihadeeswarar Temple (Big Temple)",
+            "Explore the Thanjavur Maratha Palace and Museum",
+            "Admire the bronze sculptures at the Art Gallery",
+            "Discover the famous Tanjore paintings",
+            "An easy and enriching day trip from Trichy"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "Hatchback (Indica)"],
+        "faq": [
+            {
+                "question": "Can Trichy and Thanjavur be covered in a single day?",
+                "answer": "Yes, it's very possible. You can start early from Trichy, explore the Srirangam and Rockfort temples, then proceed to Thanjavur to see the Big Temple, and return to Trichy by evening."
+            },
+            {
+                "question": "What is the dress code for entering the Brihadeeswarar Temple?",
+                "answer": "As it is a place of worship, visitors are expected to dress modestly. It is recommended to wear clothes that cover your shoulders and knees. You will also be required to enter the temple barefoot."
+            }
+        ]
+    },
+    {
+        "origin": "Salem",
+        "origin_tamil": "சேலம்",
+        "destination": "Yercaud",
+        "destination_tamil": "ஏற்காடு",
+        "category": "hills",
+        "category_display": "Quick Hill Escape",
+        "trip_type": ["Hill Station", "Weekend", "Quick Getaway", "Nature"],
+        "search_keywords": ["jewel of the south", "20 hairpin bends", "yercaud lake", "pagoda point"],
+        "duration": "1 hour",
+        "distance_km": 30,
+        "image_path": [
+            "salem-to-yercaud-1.webp",
+            "salem-to-yercaud-2.webp",
+            "salem-to-yercaud-3.webp",
+            "salem-to-yercaud-4.webp",
+            "salem-to-yercaud-5.webp"
+        ],
+        "page_intro": "The quickest hill station getaway in Tamil Nadu! Journey from the city of Salem up the exciting 20 hairpin bends to the 'Jewel of the South', Yercaud. This peaceful and budget-friendly hill station offers a beautiful lake, coffee plantations, and stunning viewpoints.",
+        "seo_meta_description": "Book a quick cab from Salem to Yercaud. A 1-hour drive with 20 hairpin bends to this beautiful hill station. Perfect for a day trip or weekend escape.",
+        "best_time_to_visit": "October to June.",
+        "route_highlights": [
+            "Experience the thrilling drive up the 20 hairpin bends",
+            "Enjoy boating in the serene Yercaud Lake",
+            "Get panoramic views from Lady's Seat and Pagoda Point",
+            "Walk through lush coffee and orange plantations",
+            "A perfect, quick escape from the city"
+        ],
+        "vehicle_suggestions": ["Hatchback (Indica)", "Sedan (Dzire, Etios)"],
+        "faq": [
+            {
+                "question": "Is the Yercaud ghat road safe for all passengers?",
+                "answer": "Yes, the road is well-maintained. While it has 20 hairpin bends, it is not as steep as some other ghat roads. Our drivers are extremely familiar with this route, ensuring a safe ride for everyone, including families with children."
+            },
+            {
+                "question": "Are there monkeys on the hairpin bends?",
+                "answer": "Yes, you will often see monkeys along the ghat road. It is advisable not to feed them and to keep your car windows closed when stopped to ensure your safety and theirs."
+            }
+        ]
+    },
+    {
+        "origin": "Chennai",
+        "origin_tamil": "சென்னை",
+        "destination": "Kanchipuram",
+        "destination_tamil": "காஞ்சிபுரம்",
+        "category": "spiritual",
+        "category_display": "Silk & Temple City",
+        "trip_type": ["Spiritual", "Heritage", "Shopping", "Day Trip"],
+        "search_keywords": ["kanjeevaram sarees", "silk sarees", "ekambareswarar temple", "kailasanathar temple"],
+        "duration": "2–3 hours",
+        "distance_km": 75,
+        "image_path": [
+            "chennai-to-kanchipuram-1.webp",
+            "chennai-to-kanchipuram-2.webp",
+            "chennai-to-kanchipuram-3.webp",
+            "chennai-to-kanchipuram-4.webp",
+            "chennai-to-kanchipuram-5.webp"
+        ],
+        "page_intro": "A journey into spirituality and tradition. Travel from Chennai to the ancient city of Kanchipuram, renowned for its majestic temples and world-famous Kanjeevaram silk sarees. It's a perfect day trip for both pilgrims and shoppers.",
+        "seo_meta_description": "Book a taxi from Chennai to Kanchipuram for temple visits and silk saree shopping. A 2-3 hour drive to the 'City of a Thousand Temples'.",
+        "best_time_to_visit": "October to March for comfortable temple hopping.",
+        "route_highlights": [
+            "Visit ancient and architecturally brilliant temples like Kailasanathar and Ekambareswarar",
+            "Shop for authentic Kanjeevaram silk sarees directly from the weavers",
+            "Explore the rich history of one of India's seven sacred cities (Sapta Puri)",
+            "A culturally immersive day trip from Chennai",
+            "Taste the famous Kanchipuram Idli"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "Hatchback (Indica)"],
+        "faq": [
+            {
+                "question": "How can we identify authentic Kanjeevaram sarees?",
+                "answer": "Authentic sarees have a Silk Mark certification. It's best to buy from reputable, government-approved cooperative societies or established shops. Our drivers are locals and can guide you to trusted stores."
+            },
+            {
+                "question": "Are all the major temples located close to each other?",
+                "answer": "The main temples are spread across the town. Having a cab at your disposal is the most convenient way to visit multiple temples like Ekambareswarar, Varadharaja Perumal, and Kamakshi Amman comfortably."
+            }
+        ]
+    },
+    {
+        "origin": "Bangalore",
+        "origin_tamil": "பெங்களூரு",
+        "destination": "Chikmagalur",
+        "destination_tamil": "சிக்மகளூர்",
+        "category": "hills",
+        "category_display": "Coffee Land of Karnataka",
+        "trip_type": ["Hill Station", "Nature", "Trekking", "Couples"],
+        "search_keywords": ["mullayanagiri", "baba budangiri", "coffee plantations", "trekking"],
+        "duration": "4–6 hours",
+        "distance_km": 245,
+        "image_path": [
+            "bangalore-to-chikmagalur-1.webp",
+            "bangalore-to-chikmagalur-2.webp",
+            "bangalore-to-chikmagalur-3.webp",
+            "bangalore-to-chikmagalur-4.webp",
+            "bangalore-to-chikmagalur-5.webp"
+        ],
+        "page_intro": "Discover the birthplace of coffee in India with a scenic road trip from Bangalore to Chikmagalur. Nestled in the Western Ghats, this serene hill station is a paradise for nature lovers, offering sprawling coffee estates, misty mountains, and incredible trekking trails.",
+        "seo_meta_description": "Plan your weekend getaway from Bangalore to Chikmagalur with our cab service. A 4-6 hour drive to the coffee land of Karnataka. Trek Mullayanagiri and explore estates.",
+        "best_time_to_visit": "September to May.",
+        "route_highlights": [
+            "Trek to Mullayanagiri, the highest peak in Karnataka",
+            "Explore the scenic coffee estates and learn about coffee cultivation",
+            "Visit the beautiful Hebbe Falls and Jhari Waterfalls",
+            "Drive to the spiritual sites of Baba Budangiri and Datta Peeta",
+            "A perfect destination for trekking and nature photography"
+        ],
+        "vehicle_suggestions": ["SUV (Innova, Ertiga) for comfort and space"],
+        "faq": [
+            {
+                "question": "Is a private cab necessary for sightseeing in Chikmagalur?",
+                "answer": "Yes, highly recommended. The main attractions like Mullayanagiri, Baba Budangiri, and the waterfalls are spread out. Having a dedicated vehicle gives you the flexibility to explore them at your own pace."
+            },
+            {
+                "question": "Are the roads to Mullayanagiri peak difficult to drive on?",
+                "answer": "The final stretch to the Mullayanagiri peak is very narrow and steep. Our experienced drivers are skilled at navigating this, or you can hire local jeeps from the base for the final ascent, which is a popular and safe option."
+            }
+        ]
+    },
+    {
+        "origin": "Hyderabad",
+        "origin_tamil": "ஹைதராபாத்",
+        "destination": "Warangal",
+        "destination_tamil": "வாரங்கல்",
+        "category": "leisure",
+        "category_display": "Historical Capital",
+        "trip_type": ["Heritage", "Historical", "Day Trip"],
+        "search_keywords": ["kakatiya dynasty", "thousand pillar temple", "warangal fort", "ramappa temple"],
+        "duration": "3–4 hours",
+        "distance_km": 150,
+        "image_path": [
+            "hyderabad-to-warangal-1.webp",
+            "hyderabad-to-warangal-2.webp",
+            "hyderabad-to-warangal-3.webp",
+            "hyderabad-to-warangal-4.webp",
+            "hyderabad-to-warangal-5.webp"
+        ],
+        "page_intro": "Step back in time with a road trip from Hyderabad to Warangal, the ancient capital of the Kakatiya dynasty. This journey is a treat for history and architecture enthusiasts, featuring magnificent temples, forts, and lakes that tell tales of a glorious past.",
+        "seo_meta_description": "Book a cab from Hyderabad to Warangal for a historical day trip. A 3-4 hour drive to explore Warangal Fort, Thousand Pillar Temple, and the UNESCO-listed Ramappa Temple.",
+        "best_time_to_visit": "September to March.",
+        "route_highlights": [
+            "Explore the ruins and gateways of the historic Warangal Fort",
+            "Visit the unique star-shaped Thousand Pillar Temple",
+            "Discover the UNESCO World Heritage Site, Ramappa Temple",
+            "Enjoy a boat ride on the picturesque Pakhal Lake",
+            "A deep dive into the history of the Kakatiya kingdom"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "SUV (Innova)"],
+        "faq": [
+            {
+                "question": "Is Ramappa Temple far from Warangal city?",
+                "answer": "Yes, the Ramappa Temple is located about 70 km from Warangal. It's best to book a full-day cab from Hyderabad that covers all the sites, including this UNESCO gem."
+            },
+            {
+                "question": "How is the road condition from Hyderabad to Warangal?",
+                "answer": "The road is a well-maintained national highway, making for a smooth and comfortable drive. The journey is straightforward and pleasant."
+            }
+        ]
+    },
+    {
+        "origin": "Hyderabad",
+        "origin_tamil": "ஹைதராபாத்",
+        "destination": "Vijayawada",
+        "destination_tamil": "விஜயவாடா",
+        "category": "b2b",
+        "category_display": "Andhra Business Hub",
+        "trip_type": ["Business", "Spiritual", "Interstate"],
+        "search_keywords": ["bezawada", "kanaka durga temple", "prakasam barrage", "business travel"],
+        "duration": "5–6 hours",
+        "distance_km": 275,
+        "image_path": [
+            "hyderabad-to-vijayawada-1.webp",
+            "hyderabad-to-vijayawada-2.webp",
+            "hyderabad-to-vijayawada-3.webp",
+            "hyderabad-to-vijayawada-4.webp",
+            "hyderabad-to-vijayawada-5.webp"
+        ],
+        "page_intro": "A key commercial route connecting the capitals of Telangana and Andhra Pradesh. Our cab service from Hyderabad to Vijayawada is ideal for business travelers, offering a comfortable and efficient mode of transport to this bustling city on the banks of the Krishna River.",
+        "seo_meta_description": "Book an efficient cab service from Hyderabad to Vijayawada. A 5-6 hour journey perfect for B2B travel, corporate needs, and visiting the Kanaka Durga Temple.",
+        "best_time_to_visit": "October to March.",
+        "route_highlights": [
+            "An important route for interstate business travel",
+            "Seek blessings at the Kanaka Durga Temple atop Indrakeeladri Hill",
+            "Drive over the iconic Prakasam Barrage",
+            "Explore the ancient Undavalli Caves",
+            "Comfortable door-to-door service for business meetings"
+        ],
+        "vehicle_suggestions": ["Sedan (Etios, Dzire)", "SUV (Innova)"],
+        "faq": [
+            {
+                "question": "How is the highway between Hyderabad and Vijayawada?",
+                "answer": "National Highway 65 connecting the two cities is an excellent six-lane expressway, ensuring a fast, smooth, and safe journey. It's one of the best highways in the region."
+            },
+            {
+                "question": "Can I book a one-way drop to Vijayawada?",
+                "answer": "Yes, we offer reliable one-way taxi services for this route, which is a popular choice for business travelers and those relocating."
+            }
+        ]
+    },
+    {
+        "origin": "Chennai",
+        "origin_tamil": "சென்னை",
+        "destination": "Yelagiri",
+        "destination_tamil": "ஏலகிரி",
+        "category": "hills",
+        "category_display": "Budget Hill Station",
+        "trip_type": ["Hill Station", "Weekend", "Budget Travel", "Adventure"],
+        "search_keywords": ["14 hairpin bends", "yelagiri lake", "paragliding", "budget getaway"],
+        "duration": "4–5 hours",
+        "distance_km": 230,
+        "image_path": [
+            "chennai-to-yelagiri-1.webp",
+            "chennai-to-yelagiri-2.webp",
+            "chennai-to-yelagiri-3.webp",
+            "chennai-to-yelagiri-4.webp",
+            "chennai-to-yelagiri-5.webp"
+        ],
+        "page_intro": "Looking for a quick and budget-friendly hill station escape from Chennai? Yelagiri is the perfect destination. The journey involves a thrilling drive up 14 hairpin bends and leads to a peaceful retreat with a lovely lake, nature parks, and adventure sports options.",
+        "seo_meta_description": "Book a budget-friendly cab from Chennai to Yelagiri for a weekend escape. A 4-5 hour journey featuring 14 hairpin bends. Enjoy boating, trekking, and paragliding.",
+        "best_time_to_visit": "November to February for cool and pleasant weather.",
+        "route_highlights": [
+            "Navigate the exciting 14 hairpin bends of the ghat road",
+            "Enjoy boating on the Punganur Lake",
+            "Explore the Nature Park and Jalagamparai Waterfalls",
+            "Try adventure activities like trekking and paragliding (seasonal)",
+            "A great choice for a spontaneous weekend plan"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "Hatchback (Indica)"],
+        "faq": [
+            {
+                "question": "Is Yelagiri a good destination for a long vacation?",
+                "answer": "Yelagiri is ideal for a short trip of 1-2 days. It's a small hill station, and all major attractions can be covered comfortably over a weekend."
+            },
+            {
+                "question": "What is the best time to visit Jalagamparai Waterfalls?",
+                "answer": "The waterfalls are best visited right after the monsoon season, from October to January, when the water flow is at its peak. It might be dry during the summer months."
+            }
+        ]
+    },
+    {
+        "origin": "Pondicherry",
+        "origin_tamil": "புதுச்சேரி",
+        "destination": "Mahabalipuram",
+        "destination_tamil": "மாமல்லபுரம்",
+        "category": "leisure",
+        "category_display": "Coastal Heritage Drive",
+        "trip_type": ["Heritage", "Scenic Drive", "Day Trip"],
+        "search_keywords": ["pondy", "mamallapuram", "ecr", "shore temple", "coastal drive"],
+        "duration": "2 hours",
+        "distance_km": 100,
+        "image_path": [
+            "pondicherry-to-mahabalipuram-1.webp",
+            "pondicherry-to-mahabalipuram-2.webp",
+            "pondicherry-to-mahabalipuram-3.webp",
+            "pondicherry-to-mahabalipuram-4.webp",
+            "pondicherry-to-mahabalipuram-5.webp"
+        ],
+        "page_intro": "Continue your coastal exploration with a beautiful drive north from Pondicherry to the UNESCO World Heritage site of Mahabalipuram. This journey along the ECR connects two of the region's most iconic destinations, blending French colonial charm with ancient Pallava rock-cut architecture.",
+        "seo_meta_description": "Book a cab from Pondicherry to Mahabalipuram. A scenic 2-hour ECR drive connecting two top tourist destinations. Explore ancient temples and rock sculptures.",
+        "best_time_to_visit": "October to March.",
+        "route_highlights": [
+            "A stunning coastal drive along the East Coast Road",
+            "Connects two must-visit tourist spots seamlessly",
+            "Explore the ancient rock-cut monuments of the Pallava dynasty",
+            "A perfect extension to your Pondicherry trip",
+            "Ideal for history buffs and photographers"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "SUV (Innova)"],
+        "faq": [
+            {
+                "question": "Can I book this trip as part of my airport transfer from Chennai?",
+                "answer": "Yes. A popular itinerary is Chennai Airport -> Mahabalipuram sightseeing -> Drop at Pondicherry hotel. We can customize a package that covers all these points."
+            },
+            {
+                "question": "Are there any other attractions between Pondicherry and Mahabalipuram?",
+                "answer": "The route has several attractions like the Alamparai Fort ruins and various surfing schools. You can also stop at resorts like the Radisson Blu Temple Bay for a seaside lunch."
+            }
+        ]
+    },
+    {
+        "origin": "Mysore",
+        "origin_tamil": "மைசூர்",
+        "destination": "Coorg",
+        "destination_tamil": "குடகு",
+        "category": "hills",
+        "category_display": "From Royalty to Nature",
+        "trip_type": ["Hill Station", "Nature", "Leisure", "Scenic"],
+        "search_keywords": ["mysuru", "kodagu", "madikeri", "bylakuppe", "coffee estates"],
+        "duration": "2–3 hours",
+        "distance_km": 120,
+        "image_path": [
+            "mysore-to-coorg-1.webp",
+            "mysore-to-coorg-2.webp",
+            "mysore-to-coorg-3.webp",
+            "mysore-to-coorg-4.webp",
+            "mysore-to-coorg-5.webp"
+        ],
+        "page_intro": "A beautiful transition from the royal heritage of Mysore to the lush, coffee-scented hills of Coorg. This short and scenic drive is one of the most popular tourist circuits in Karnataka, taking you through serene countryside and the Tibetan settlement of Bylakuppe.",
+        "seo_meta_description": "Book a scenic cab from Mysore to Coorg (Kodagu). A 2-3 hour journey to the 'Scotland of India'. Visit the Golden Temple at Bylakuppe on the way.",
+        "best_time_to_visit": "September to June.",
+        "route_highlights": [
+            "A quick and scenic drive between two top Karnataka destinations",
+            "Visit the Namdroling Monastery (Golden Temple) at the Bylakuppe Tibetan settlement",
+            "Enjoy the fresh aroma of coffee as you enter the Kodagu district",
+            "Explore the Dubare Elephant Camp en route",
+            "The perfect start to a relaxing hill station holiday"
+        ],
+        "vehicle_suggestions": ["Sedan (Dzire, Etios)", "SUV (Innova)"],
+        "faq": [
+            {
+                "question": "How much time should we allocate for the Bylakuppe Golden Temple?",
+                "answer": "A stop of about 1 to 1.5 hours is usually enough to explore the main monastery complex, admire the large golden statues, and experience the peaceful atmosphere."
+            },
+            {
+                "question": "Is it easy to find accommodation in Coorg?",
+                "answer": "Coorg has a wide range of accommodation, from luxury resorts to budget-friendly homestays nestled within coffee estates. It's advisable to book in advance, especially during peak seasons and long weekends."
+            }
+        ]
+    },
+    {
+        "origin": "Hyderabad",
+        "origin_tamil": "ஹைதராபாத்",
+        "destination": "Hampi",
+        "destination_tamil": "ஹம்பி",
+        "category": "leisure",
+        "category_display": "Journey to Ruins",
+        "trip_type": ["Heritage", "Historical", "Long Distance", "Adventure"],
+        "search_keywords": ["vijayanagara empire", "unesco", "boulders", "karnataka", "historical"],
+        "duration": "7–9 hours",
+        "distance_km": 385,
+        "image_path": [
+            "hyderabad-to-hampi-1.webp",
+            "hyderabad-to-hampi-2.webp",
+            "hyderabad-to-hampi-3.webp",
+            "hyderabad-to-hampi-4.webp",
+            "hyderabad-to-hampi-5.webp"
+        ],
+        "page_intro": "Embark on an epic journey from the City of Nizams to the sprawling, boulder-strewn landscape of Hampi, the former capital of the glorious Vijayanagara Empire. This road trip takes you across state lines to a UNESCO World Heritage site that feels like another world.",
+        "seo_meta_description": "Book a long-distance cab from Hyderabad to Hampi. A 7-9 hour journey to the UNESCO World Heritage site and the ruins of the Vijayanagara Empire.",
+        "best_time_to_visit": "October to February, when the weather is cool and ideal for exploring the vast open-air ruins.",
+        "route_highlights": [
+            "Explore the vast UNESCO World Heritage Site of Hampi",
+            "Visit the iconic Stone Chariot at the Vittala Temple Complex",
+            "Climb Matanga Hill for a spectacular sunrise or sunset view",
+            "Discover the unique landscape of giant boulders and ruins",
+            "A must-do trip for history lovers and explorers"
+        ],
+        "vehicle_suggestions": ["SUV (Innova, Ertiga) for long-distance comfort"],
+        "faq": [
+            {
+                "question": "How many days are needed to explore Hampi properly?",
+                "answer": "A minimum of 2 full days is recommended to see the main sights. For a more in-depth exploration, including the 'hippie island' side across the river, 3-4 days would be ideal."
+            },
+            {
+                "question": "Is it better to stay in Hospet or Hampi?",
+                "answer": "Hospet is the nearest major town with more hotel options. Hampi itself offers guesthouses and a more rustic, immersive experience. Staying in Hampi allows for early morning access to the sites. We can drop you at either location."
+            }
+        ]
+    }
+]

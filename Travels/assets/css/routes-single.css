@@ -1,0 +1,223 @@
+/* ===================================================================
+   SINGLE ROUTE PAGE STYLESHEET (V2 - HERO FORM) | SHRISH TRAVELS
+   =================================================================== */
+
+/* --- 1. Route Hero & Slideshow --- */
+.route-hero {
+    position: relative;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 4rem 1rem; /* Adjusted padding */
+    min-height: 90vh;
+}
+
+.slideshow-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+    background-color: #111827;
+}
+
+.slideshow-container .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+    box-shadow: inset 0 0 0 2000px rgba(17, 24, 39, 0.7);
+}
+
+.slideshow-container .slide.active {
+    opacity: 1;
+}
+
+/* Updated Hero Content Layout */
+.route-hero .hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column; /* Mobile: Text on top of form */
+    align-items: center;
+    gap: 2.5rem;
+    width: 100%;
+}
+
+.hero-text {
+    text-align: center;
+    max-width: 600px;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 8vw, 4rem);
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* New Form Styles in Hero */
+.route-hero-form {
+    background-color: var(--clr-bg-light);
+    color: var(--clr-text-dark); /* Ensure text inside is dark */
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+.route-hero-form h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    color: var(--clr-primary);
+}
+.route-hero-form p {
+    margin-bottom: 1.5rem;
+    color: var(--clr-text-muted);
+}
+.route-hero-form .form-group {
+    text-align: left;
+    margin-bottom: 1rem;
+}
+.route-hero-form .form-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--clr-text-muted);
+    margin-bottom: 0.25rem;
+    display: block;
+}
+.route-hero-form .cta-btn {
+    width: 100%;
+}
+.route-hero-form .cta-btn.secondary {
+    background-color: transparent;
+    border-color: var(--clr-primary);
+    color: var(--clr-primary);
+}
+.route-hero-form .cta-btn.secondary:hover {
+    background-color: var(--clr-primary);
+    color: #fff;
+}
+
+
+/* --- 2. Trip Info Bar --- */
+.trip-info-bar {
+    background-color: var(--clr-primary);
+    color: #fff;
+    padding: 1rem 0;
+    position: relative;
+    z-index: 3; /* Ensure it sits above hero content if there's any overlap */
+}
+
+.info-bar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    text-align: center;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+}
+
+/* --- 3. Main Page Content --- */
+.page-wrapper {
+    padding: 3rem 1rem;
+}
+
+.route-content-layout {
+    /* The layout is now simpler, just the article */
+    max-width: 800px; /* Constrain content width for readability */
+    margin: 0 auto;
+}
+
+.route-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.route-content h3 {
+    font-size: 1.5rem;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+}
+.highlights-list {
+    list-style: none;
+    padding-left: 0;
+}
+.highlights-list li {
+    padding-left: 1.5em;
+    text-indent: -1.5em;
+    margin-bottom: 0.75rem;
+}
+.highlights-list li::before {
+    content: "✓";
+    color: var(--clr-primary);
+    font-weight: bold;
+    margin-right: 0.75rem;
+}
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1rem;
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+}
+.detail-item h4 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--clr-text-dark);
+}
+.detail-item p {
+    color: var(--clr-text-muted);
+}
+.or-divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #ccc;
+    margin: 1.5rem 0;
+}
+.or-divider::before,
+.or-divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #eee;
+}
+.or-divider span {
+    padding: 0 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+
+/* --- 4. Responsive Design --- */
+@media (min-width: 768px) {
+    .page-wrapper {
+        padding: 4rem 1rem;
+    }
+    .details-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .route-hero .hero-content {
+        flex-direction: row; /* Desktop: Side-by-side */
+        justify-content: space-between;
+        align-items: center;
+    }
+    .hero-text {
+        text-align: left; /* Align text to the left */
+    }
+}

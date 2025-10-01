@@ -1,0 +1,86 @@
+/* ===================================================================
+   DIVISIONS.CSS | SHRISH GROUP
+   - Contains styles ONLY for the Divisions page (divisions.html).
+   =================================================================== */
+
+/* --- 1. Division Section Layout --- */
+.division-layout {
+    display: grid;
+    grid-template-columns: 1fr; /* Default to a single column on mobile */
+    gap: 2rem;
+    align-items: center;
+}
+
+.division-image img {
+    width: 100%;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* --- 2. Division Content Styling --- */
+.division-content h2 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    margin-bottom: 0.5rem;
+}
+
+.division-content .tagline {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--clr-primary);
+    display: block;
+    margin-bottom: 1.5rem;
+}
+
+.division-content p {
+    margin-bottom: 1.5rem;
+    color: #4b5563; /* A slightly softer dark color for body text */
+}
+
+/* On dark sections, use a lighter paragraph color */
+.dark .division-content p {
+    color: var(--clr-slate);
+}
+
+.division-content h3 {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.division-content ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 0.75rem;
+}
+
+.division-content li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.division-content li i {
+    color: var(--clr-primary);
+    font-size: 1.2rem;
+}
+
+.division-content .btn {
+    margin-top: 2rem;
+}
+
+/* --- 3. Responsive Media Queries (Desktop) --- */
+@media (min-width: 992px) {
+    .division-layout {
+        grid-template-columns: 1fr 1fr; /* Two equal columns on desktop */
+        gap: 4rem;
+    }
+
+    /* This reverses the order for the #travels section to create the alternating layout */
+    #travels .division-content {
+        order: -1; /* This will move the content block to the first column */
+    }
+}

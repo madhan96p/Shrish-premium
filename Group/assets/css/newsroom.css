@@ -1,0 +1,182 @@
+/* ===================================================================
+   NEWSROOM.CSS | SHRISH GROUP
+   - Contains styles ONLY for the Newsroom page (newsroom.html).
+   =================================================================== */
+
+/* --- 1. Helper & Page Header --- */
+.light-bg {
+    background-color: #f3f4f6; /* A light grey for section contrast */
+}
+
+.page-header .subtitle {
+    max-width: 700px; /* Allow for a slightly longer subtitle */
+}
+
+/* --- 2. Featured News Section --- */
+.featured-card {
+    background-color: #ffffff;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden; /* To keep the image corners rounded */
+    display: flex;
+    flex-direction: column; /* Mobile-first: image on top */
+    transition: var(--transition-speed);
+}
+.featured-card:hover {
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+    transform: translateY(-5px);
+}
+
+.featured-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.featured-content {
+    padding: 2rem;
+}
+
+.news-date {
+    display: block;
+    color: var(--clr-slate);
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.75rem;
+}
+
+.featured-content h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    margin-bottom: 1rem;
+}
+
+.featured-content p {
+    color: #4b5563;
+    margin-bottom: 2rem;
+}
+
+/* --- 3. Latest News Grid --- */
+.news-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Single column on mobile */
+    gap: 2rem;
+}
+
+.news-card {
+    background-color: #ffffff;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition-speed);
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.news-card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.news-card-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Allows the card to grow and push the link to the bottom */
+}
+
+.news-card-content h3 {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.news-card-content p {
+    color: #4b5563;
+    font-size: 0.9rem;
+    flex-grow: 1; /* Pushes the 'read more' link down */
+}
+
+.read-more {
+    color: var(--clr-primary);
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 1rem;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+/* --- 4. Media Resources Section --- */
+.media-container {
+    display: grid;
+    grid-template-columns: 1fr; /* Single column on mobile */
+    gap: 3rem;
+    align-items: center;
+}
+
+.media-content h2 {
+    margin-bottom: 1rem;
+}
+
+.media-content p {
+    max-width: 600px;
+    margin-bottom: 2rem;
+    color: #4b5563;
+}
+
+.media-contact {
+    background-color: #f3f4f6;
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    border: 1px solid #e5e7eb;
+}
+
+.media-contact h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.media-contact p {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.media-contact i {
+    color: var(--clr-primary);
+    font-size: 1.2rem;
+}
+
+/* --- 5. Responsive Media Queries (Desktop) --- */
+@media (min-width: 992px) {
+    .featured-card {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr; /* Make image larger */
+        align-items: center;
+    }
+    
+    .featured-content {
+        padding: 3rem;
+    }
+
+    .news-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .media-container {
+        grid-template-columns: 2fr 1fr; /* More space for content */
+        gap: 4rem;
+    }
+}

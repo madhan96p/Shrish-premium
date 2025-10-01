@@ -1,0 +1,65 @@
+[
+{
+            "id": 1,
+            "title": "Balaji Medical Centre",
+            "type": "Healthcare Facility",
+            "category": "commercial", 
+            "location": "13.0384219, 80.2388125",
+            "image": "https://lh3.googleusercontent.com/gpms-cs-s/AB8u6HanvA2IF9bpa37ugmzYc50EATJdt0iwqzUnV6kD98yUKOkG5Xn5qMtdvTsg-wZKIw5kS9ltJUA6cuqiiRdt1HpIUEhyVVhBJHFLkCk2KPeon_fm7CPi194Dqo28GI29hLxBFfY=w900-h600-k-no-pi-35.44310601022916-ya92.22976309850492-ro0-fo100",
+            "description": "A modern healthcare facility designed for accessibility and efficiency, located in the heart of Chennai.",
+            "featured": true,
+            "mapLink": "https://www.google.com/maps/place/Balaji+Medical+Centre/@13.0384815,80.2388369,3a,90y,175.23h,125.44t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgICqt5TKPA!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAB8u6HanvA2IF9bpa37ugmzYc50EATJdt0iwqzUnV6kD98yUKOkG5Xn5qMtdvTsg-wZKIw5kS9ltJUA6cuqiiRdt1HpIUEhyVVhBJHFLkCk2KPeon_fm7CPi194Dqo28GI29hLxBFfY%3Dw900-h600-k-no-pi-35.44310601022916-ya92.22976309850492-ro0-fo100"
+        },
+        {
+            "id": 2,
+            "title": "Sree Ganesh Mahal - Poonamallee",
+            "type": "Event Hall",
+            "category": "commercial",
+            "location": "Poonamallee, Chennai",
+            "image": "https://lh3.googleusercontent.com/gps-cs-s/AC9h4nobfpeY9jYB1FSqnDD71h5uBQEAm26R7TL6MMh4wpdGB91Wuu6kVRj7DGUaRvqOrxFFzL3v9r-F2iXTL_9VZzACPkBCgGj1LZQUiaE54Unca5eqSTeiol8r6bULBiw18p5S0bs=w203-h114-k-no",
+            "description": "A landmark event hall known for hosting weddings and corporate functions with modern facilities and easy accessibility.",
+            "featured": true,
+            "mapLink": "https://www.google.com/maps/place/Sree+Ganesh+Mahal/@13.0663345,80.177396,3a,77.3y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgID309OZWQ!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FAC9h4nobfpeY9jYB1FSqnDD71h5uBQEAm26R7TL6MMh4wpdGB91Wuu6kVRj7DGUaRvqOrxFFzL3v9r-F2iXTL_9VZzACPkBCgGj1LZQUiaE54Unca5eqSTeiol8r6bULBiw18p5S0bs%3Dw203-h114-k-no!7i1024!8i576"
+        }
+        ,
+        {
+            "id": 3,
+            "title": "Balaji Medical Centre – Cuddalore",
+            "type": "Healthcare Facility",
+            "category": "commercial",
+            "location": "Cuddalore, Tamil Nadu",
+            "image": "https://lh3.googleusercontent.com/p/AF1QipO7AwmxSIb-UW4LxhALVE4sNwBQbwbHqrSB23FS=w203-h152-k-no",
+            "description": "A modern multi-specialty medical centre in the heart of Cuddalore, known for advanced healthcare services and patient-centric infrastructure.",
+            "featured": true,
+            "mapLink": "https://www.google.com/maps/place/Balaji+Medical+Centre+Cuddalore/@11.7625089,79.7526606,3a,75y,317.69h,92.05t/data=!3m7!1e1!3m5!1skdwp36T05ZXDSVY5cNa0nQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2.0511792376475455%26panoid%3Dkdwp36T05ZXDSVY5cNa0nQ%26yaw%3D317.68952438698483!7i13312!8i6656"
+        },
+        {
+            "id": 4,
+            "title": "Balaji Medical Center – Thoraipakkam",
+            "type": "Healthcare Facility",
+            "category": "infrastructure",
+            "location": "Thoraipakkam, Chennai",
+            "image": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?cb_client=maps_sv.tactile&w=900&h=600&pitch=-7.76&panoid=GqLw5U7zbqDGs8q5pdDBUA&yaw=11.90",
+            "description": "A well-established medical center serving the Thoraipakkam community with outpatient care, diagnostics, and primary health services.",
+            "featured": false,
+            "mapLink": "https://www.google.com/maps/place/Balaji+Medical+Center/@12.933474,80.2312154,3a,75y,11.9h,97.76t/data=!3m7!1e1!3m5!1sGqLw5U7zbqDGs8q5pdDBUA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-7.762619913668303%26panoid%3DGqLw5U7zbqDGs8q5pdDBUA%26yaw%3D11.904729161466435!7i16384!8i8192"
+        },
+        {
+            "id": 5,
+            "title": "Balaji Medical Centre - Mangalore",
+            "type": "Medical Facility",
+            "category": "healthcare",
+            "location": "Mangalore, Karnataka",
+            "image": "assets/img/Commercial.jpg",
+            "featured": false
+        },
+        {
+            "id": 6,
+            "title": "In-progress Sites at Velachery",
+            "type": "Associates",
+            "category": "residential", 
+            "location": "Velachery, Chennai",
+            "image": "assets/img/velachery-site.jpg", 
+            "featured": false
+        }
+]

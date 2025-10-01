@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salary Slip Generator - Shrish Travels</title>
+    <meta name="description"
+        content="Generate, manage, and print professional salary slips for Shrish Travels drivers.">
+
+    <link rel="stylesheet" href="assets/css/salary_slip.css">
+
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="action-buttons-container">
+        <div class="fab-options">
+            <button type="button" class="action-button share" id="share-button" data-tooltip="Copy link with data">
+                <span class="icon"><i class="fas fa-share-alt"></i></span>
+                <span class="text">Share for Approval</span>
+            </button>
+            <button type="button" class="action-button print" id="print-button" data-tooltip="Print or Save as PDF">
+                <span class="icon"><i class="fas fa-print"></i></span>
+                <span class="text">Print Slip</span>
+            </button>
+            <button type="button" class="action-button reset" id="reset-button" data-tooltip="Clear all fields">
+                <span class="icon"><i class="fas fa-undo"></i></span>
+                <span class="text">Reset Form</span>
+            </button>
+        </div>
+        <div class="fab-main" id="fab-main-toggle">+</div>
+    </div>
+    <div class="load-code-container">
+        <input type="text" id="share-code-input" placeholder="Paste Share Code here...">
+        <button type="button" id="load-code-button">
+            <span class="button-text">Load from Code</span>
+            <div class="loader"></div>
+        </button>
+    </div>
+
+
+    <form id="salarySlipForm">
+        <div class="salary-slip-screen">
+            <header class="header">
+                <img src="assets/images/sh1.png" alt="Shrish Travels Logo" class="logo-screen">
+                <h2>Salary Slip Generator</h2>
+            </header>
+
+            <h3 class="section-header">Employee & Pay Period</h3>
+            <div class="details-grid">
+                <div class="form-group">
+                    <input type="text" id="employee-name" list="driver-list" placeholder=" " required>
+                    <label for="employee-name">Employee Name</label>
+                    <datalist id="driver-list"></datalist>
+                </div>
+                <div class="form-group">
+                    <input type="month" id="pay-period" placeholder=" ">
+                    <label for="pay-period">Salary for Month</label>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="employee-id" placeholder=" " readonly>
+                    <label for="employee-id">Employee ID</label>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="joined-date" placeholder=" " readonly>
+                    <label for="joined-date">Date of Joining</label>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="designation" placeholder=" " readonly>
+                    <label for="designation">Designation</label>
+                </div>
+            </div>
+
+            <h3 class="section-header">Earnings & Allowances</h3>
+            <div class="details-grid earnings-grid">
+                <div class="form-group">
+                    <input type="number" id="monthly-salary" placeholder=" " required>
+                    <label for="monthly-salary">Monthly Salary (₹)</label>
+                </div>
+                <div class="form-group-inline">
+                    <label>Out Station</label>
+                    <input type="number" id="outstation-qty" placeholder="Qty">
+                    <span>x</span>
+                    <input type="number" id="outstation-rate" placeholder="Rate (₹)">
+                </div>
+                <div class="form-group-inline">
+                    <label>Extra Duty</label>
+                    <input type="number" id="extraduty-qty" placeholder="Qty">
+                    <span>x</span>
+                    <input type="number" id="extraduty-rate" placeholder="Rate (₹)">
+                </div>
+            </div>
+
+            <h3 class="section-header">Deductions & Days</h3>
+            <div class="details-grid">
+                <div class="form-group">
+                    <input type="number" id="advance-deduction" placeholder=" ">
+                    <label for="advance-deduction">Advance Deduction (₹)</label>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="lop-days" placeholder=" ">
+                    <label for="lop-days">Loss of Pay (LOP) Days</label>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="total-month-days" placeholder=" ">
+                    <label for="total-month-days">Total Days in Month</label>
+                </div>
+                <h3 class="section-header">Adjustments</h3>
+                <div class="details-grid">
+                    <div class="form-group">
+                        <input type="number" id="adjustment-amount" placeholder=" ">
+                        <label for="adjustment-amount">Adjustment (+/- ₹)</label>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="section-header">Signatures</h3>
+            <footer class="footer">
+                <div class="signature-area">
+                    For <strong>SHRISH TRAVELS</strong>
+                    <div class="signature-box" onclick="openSignaturePad('auth-signature-image')">
+                        <span id="auth-sig-placeholder">Tap to sign</span>
+                        <img id="auth-signature-image" class="signature-image" alt="Authorised Signature">
+                    </div>
+                    Authorised Signatory
+                </div>
+                <div class="signature-area">
+                    Employee Signature
+                    <div class="signature-box" onclick="openSignaturePad('employee-signature-image')">
+                        <span id="employee-sig-placeholder">Tap to sign</span>
+                        <img id="employee-signature-image" class="signature-image" alt="Employee Signature">
+                    </div>
+                    Employee Signature
+                </div>
+            </footer>
+            <div class="net-pay-display">
+                <h3>Net Payable Amount</h3>
+                <p id="screen-net-payable">₹ 0.00</p>
+            </div>
+        </div>
+    </form>
+
+    <div class="salary-slip-print">
+        <header class="print-header">
+            <img src="assets/images/sh1.png" alt="Shrish Travels Logo" class="logo-print">
+            <div class="company-details">
+                <h1>SHRISH TRAVELS</h1>
+                <p>Plot No.5, Door No.G1, 1st Main Road, Gangai Nagar, Velachery, Chennai - 600042</p>
+                <p><strong>Email:</strong> shrishtravels1@gmail.com | <strong>Mobile:</strong> +919176500207|
+                    +918883451668</p>
+            </div>
+        </header>
+
+        <div class="slip-title">
+            <h2>Salary Slip for the Month of - <span id="print-pay-period"></span></h2>
+        </div>
+
+        <table class="employee-info-table">
+            <tr>
+                <td><strong>Employee Name:</strong> <span id="print-employee-name"></span></td>
+                <td><strong>Employee ID:</strong> <span id="print-employee-id"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Designation:</strong> <span id="print-designation"></span></td>
+                <td><strong>Pay Date:</strong> <span id="print-pay-date"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Joined date:</strong> <span id="print-joined-date"></span></td>
+                <td><strong>LOP Days:</strong> <span id="print-lop-days"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Total Days:</strong> <span id="print-total-month-days"></span></td>
+                <td><strong>Net Payable Days:</strong> <span id="print-payable-days"></span></td>
+            </tr>
+        </table>
+
+        <table class="main-salary-table">
+            <thead>
+                <tr>
+                    <th>Earnings & Allowances</th>
+                    <th class="amount">Amount (₹)</th>
+                    <th>Deductions</th>
+                    <th class="amount">Amount (₹)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monthly Salary</td>
+                    <td id="print-monthly-salary" class="amount"></td>
+                    <td>Loss of Pay (LOP) Deduction</td>
+                    <td id="print-lop-deduction" class="amount"></td>
+                </tr>
+                <tr>
+                    <td>Out Station (<span id="print-outstation-calc"></span>)</td>
+                    <td id="print-outstation-total" class="amount"></td>
+                    <td>Advance</td>
+                    <td id="print-advance-deduction" class="amount"></td>
+                </tr>
+                <tr>
+                    <td>Extra Duty (<span id="print-extraduty-calc"></span>)</td>
+                    <td id="print-extraduty-total" class="amount"></td>
+                    <td></td>
+                    <td class="amount"></td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th>Total Earnings (A)</th>
+                    <th id="print-total-earnings" class="amount"></th>
+                    <th>Total Deductions (B)</th>
+                    <th id="print-total-deductions" class="amount"></th>
+                </tr>
+            </tfoot>
+        </table>
+
+        <div class="net-payable-section">
+            <div class="net-payable-amount">
+                <span>Net Payable Salary (A - B)</span>
+                <strong id="print-net-payable"></strong>
+            </div>
+            <div class="net-payable-words" id="print-net-payable-words">
+            </div>
+            <div class="net-payable-note" id="print-net-payable-note"></div>
+        </div>
+
+        <footer class="print-footer">
+            <div class="print-signature-box">
+                <img id="print-auth-signature-image" class="signature-display" alt="Auth Signature">
+                <p>Authorised Signatory</p>
+            </div>
+            <div class="print-signature-box">
+                <img id="print-employee-signature-image" class="signature-display" alt="Employee Signature">
+                <p>Employee's Signature</p>
+            </div>
+        </footer>
+    </div>
+
+
+    <div id="signature-modal">
+        <div id="signature-modal-content">
+            <p>Please sign in the box below</p>
+            <canvas id="signature-canvas"></canvas>
+            <div class="modal-buttons">
+                <button class="btn-clear" onclick="clearSignature()">Clear</button>
+                <button class="btn-cancel" onclick="closeSignaturePad()">Cancel</button>
+                <button class="btn-save" onclick="saveSignature()">Save Signature</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="action-confirm-modal" id="action-confirm-modal">
+        <div class="modal-content">
+            <h3 id="action-confirm-title">Confirm Action</h3>
+            <p id="action-confirm-message">Are you sure?</p>
+            <div class="modal-actions">
+                <button class="modal-button cancel" id="action-cancel-button">Cancel</button>
+                <button class="modal-button confirm" id="action-confirm-button">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/signature_pad@4.1.7/dist/signature_pad.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lz-string/1.4.4/lz-string.min.js"></script>
+    <script src="assets/js/salary_slip.js"></script>
+    <div id="toast-notification" class="toast-notification">
+        <span id="toast-message"></span>
+    </div>
+</body>
+
+</html>
